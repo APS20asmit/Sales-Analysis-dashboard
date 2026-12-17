@@ -1,0 +1,1037 @@
+Order ID,Order Date,Customer ID,Customer Name,Gender,Product ID,Product Name,Category,Sub-Category,Quantity,Unit Price,Sales,Cost,Profit,Region,State,Payment Mode
+ORD-100001,2023-01-01,C1285,Manish M. Verma,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,1,131.0,131.0,122.77,8.23,North,Uttar Pradesh,Cash
+ORD-100002,2023-01-02,C1170,Ankit N. Pillai,Male,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,5,25.0,125.0,118.67,6.33,North,Haryana,UPI
+ORD-100003,2023-01-03,C1253,Harsh W. Das,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,616.0,616.0,548.89,67.11,West,Rajasthan,Credit Card
+ORD-100004,2023-01-04,C1041,Shruti U. Reddy,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,1,86.0,86.0,81.34,4.66,West,Rajasthan,Debit Card
+ORD-100005,2023-01-04,C1115,Neha S. Patel,Female,P143,Shampoo (340 ml),Personal Care,Hair Care,3,303.0,909.0,570.09,338.91,East,West Bengal,Credit Card
+ORD-100006,2023-01-06,C1253,Harsh W. Das,Male,P119,Cola (2 L),Beverages,Soft Drinks,5,94.0,470.0,344.3,125.7,West,Rajasthan,UPI
+ORD-100007,2023-01-07,C1084,Aditi J. Joshi,Female,P121,Orange Juice (1 L),Beverages,Juices,4,123.0,492.0,373.51,118.49,North,Punjab,UPI
+ORD-100008,2023-01-08,C1171,Nikhil U. Khan,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,2,133.0,266.0,253.94,12.06,North,Haryana,Debit Card
+ORD-100009,2023-01-09,C1149,Neha W. Joshi,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,4,54.0,216.0,152.21,63.79,West,Gujarat,Credit Card
+ORD-100010,2023-01-09,C1163,Manish Q. Reddy,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,3,153.0,459.0,352.66,106.34,West,Rajasthan,Cash
+ORD-100011,2023-01-11,C1241,Zoya Q. Khan,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,41.0,205.0,189.54,15.46,Central,Madhya Pradesh,UPI
+ORD-100012,2023-01-12,C1033,Siddharth Q. Iyer,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,1,172.0,172.0,128.96,43.04,East,Odisha,UPI
+ORD-100013,2023-01-14,C1169,Nandini G. Mehta,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,1,139.0,139.0,130.27,8.73,North,Haryana,UPI
+ORD-100014,2023-01-14,C1004,Meera V. Chauhan,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,40.0,80.0,74.2,5.8,East,Bihar,UPI
+ORD-100015,2023-01-15,C1285,Manish M. Verma,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,5,22.0,110.0,84.28,25.72,North,Uttar Pradesh,UPI
+ORD-100016,2023-01-15,C1184,Rohan H. Das,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,4,266.0,1064.0,858.88,205.12,West,Maharashtra,UPI
+ORD-100017,2023-01-17,C1088,Aditi L. Nair,Female,P121,Orange Juice (1 L),Beverages,Juices,1,120.0,120.0,84.13,35.87,North,Delhi,Cash
+ORD-100018,2023-01-20,C1033,Siddharth Q. Iyer,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,1,44.0,44.0,37.51,6.49,East,Odisha,Net Banking
+ORD-100019,2023-01-20,C1089,Diya S. Mishra,Female,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,1,218.0,218.0,150.29,67.71,West,Gujarat,Cash
+ORD-100020,2023-01-20,C1235,Aditya A. Singh,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,3,54.0,162.0,124.42,37.58,North,Haryana,Credit Card
+ORD-100021,2023-01-20,C1125,Arjun K. Nair,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,2,169.0,338.0,266.99,71.01,West,Maharashtra,Net Banking
+ORD-100022,2023-01-22,C1035,Arjun E. Nair,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,5,56.0,280.0,221.97,58.03,North,Uttar Pradesh,Net Banking
+ORD-100023,2023-01-22,C1190,Aditya X. Singh,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,8,69.0,552.0,404.88,147.12,South,Karnataka,UPI
+ORD-100024,2023-01-22,C1259,Riya M. Reddy,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,40.0,80.0,76.04,3.96,East,West Bengal,Net Banking
+ORD-100025,2023-01-22,C1271,Aditya S. Gupta,Male,P114,Whole Wheat Atta (10 kg),Staples & Grains,Rice & Flour,1,475.0,475.0,437.15,37.85,North,Delhi,Unknown
+ORD-100026,2023-01-24,C1264,Unknown,Male,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,5,68.0,340.0,296.61,43.39,North,Uttar Pradesh,Debit Card
+ORD-100027,2023-01-24,C1016,Isha B. Sharma,Female,P145,Toothpaste (200 g),Personal Care,Oral Care,4,114.0,456.0,316.09,139.91,South,Kerala,UPI
+ORD-100028,2023-01-25,C1243,Isha E. Verma,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,3,51.0,153.0,97.83,55.17,South,Karnataka,Cash
+ORD-100029,2023-01-26,C1287,Varun A. Iyer,Male,P119,Cola (2 L),Beverages,Soft Drinks,5,95.0,475.0,317.76,157.24,West,Gujarat,UPI
+ORD-100030,2023-01-26,C1015,Diya U. Pillai,Female,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,1,68.0,68.0,52.41,15.59,West,Maharashtra,Debit Card
+ORD-100031,2023-01-27,C1307,Arjun K. Reddy,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,3,51.0,153.0,100.42,52.58,West,Gujarat,UPI
+ORD-100032,2023-01-28,C1292,Zoya J. Joshi,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,8,68.0,544.0,472.66,71.34,South,Kerala,Cash
+ORD-100033,2023-01-29,C1222,Gaurav N. Banerjee,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,8,49.0,392.0,267.44,124.56,North,Uttar Pradesh,Cash
+ORD-100034,2023-01-29,C1033,Siddharth Q. Iyer,Male,P144,Deodorant (150 ml),Personal Care,Fragrance,1,177.0,177.0,119.91,57.09,East,Odisha,Debit Card
+ORD-100035,2023-01-30,C1027,Ananya A. Pillai,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,5,89.0,445.0,360.46,84.54,East,Odisha,UPI
+ORD-100036,2023-01-30,C1068,Gaurav B. Verma,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,2,56.0,112.0,89.19,22.81,North,Punjab,Credit Card
+ORD-100037,2023-02-01,C1279,Aarav W. Das,Male,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,2,192.0,384.0,279.27,104.73,South,Kerala,UPI
+ORD-100038,2023-02-01,C1156,Priya T. Verma,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,3,129.0,387.0,267.61,119.39,East,Bihar,Cash
+ORD-100039,2023-02-05,C1177,Siddharth K. Mishra,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,3,173.0,519.0,413.8,105.2,East,Odisha,UPI
+ORD-100040,2023-02-05,C1145,Shruti U. Patel,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,49.0,98.0,95.87,2.13,Central,Madhya Pradesh,UPI
+ORD-100041,2023-02-05,C1302,Priya B. Das,Female,P143,Shampoo (340 ml),Personal Care,Hair Care,2,314.0,628.0,415.31,212.69,Central,Madhya Pradesh,UPI
+ORD-100042,2023-02-05,C1146,Varun B. Mishra,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,39.0,195.0,188.2,6.8,East,Odisha,UPI
+ORD-100043,2023-02-05,C1134,Rahul V. Nair,Male,P119,Cola (2 L),Beverages,Soft Drinks,4,96.0,384.0,282.99,101.01,West,Maharashtra,Debit Card
+ORD-100044,2023-02-05,C1010,Meera L. Iyer,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,303.0,303.0,206.46,96.54,West,Rajasthan,UPI
+ORD-100045,2023-02-07,C1233,Harsh M. Mishra,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,2,246.0,492.0,316.87,175.13,South,Telangana,Debit Card
+ORD-100046,2023-02-07,C1061,Nikhil E. Reddy,Male,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,1,216.0,216.0,155.24,60.76,North,Punjab,UPI
+ORD-100047,2023-02-07,C1080,Pooja H. Yadav,Female,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,4,108.0,432.0,274.1,157.9,West,Gujarat,Credit Card
+ORD-100048,2023-02-08,C1162,Siddharth J. Iyer,Male,P115,Toor Dal (1 kg),Staples & Grains,Pulses,1,168.0,168.0,152.75,15.25,East,Odisha,UPI
+ORD-100049,2023-02-10,C1218,Kavya L. Gupta,Female,P122,Packaged Water (12 x 1 L),Beverages,Water,2,170.0,340.0,258.41,81.59,North,Uttar Pradesh,Debit Card
+ORD-100050,2023-02-11,C1312,Meera T. Patel,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,1,128.0,128.0,92.37,35.63,South,Kerala,UPI
+ORD-100051,2023-02-12,C1051,Rahul M. Nair,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,2,141.0,282.0,214.92,67.08,North,Delhi,UPI
+ORD-100052,2023-02-12,C1076,Imran F. Yadav,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,5,44.0,220.0,180.21,39.79,West,Gujarat,Net Banking
+ORD-100053,2023-02-13,C1159,Imran O. Sharma,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,267.0,267.0,225.22,41.78,Central,Madhya Pradesh,Net Banking
+ORD-100054,2023-02-13,C1285,Manish M. Verma,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,3,233.0,699.0,481.08,217.92,North,Uttar Pradesh,UPI
+ORD-100055,2023-02-14,C1145,Shruti U. Patel,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,616.0,616.0,574.75,41.25,Central,Madhya Pradesh,Credit Card
+ORD-100056,2023-02-14,C1241,Zoya Q. Khan,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,5,55.0,275.0,209.83,65.17,Central,Madhya Pradesh,Debit Card
+ORD-100057,2023-02-15,C1318,Pooja J. Singh,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,1,21.0,21.0,15.32,5.68,South,Telangana,Net Banking
+ORD-100058,2023-02-17,C1296,Riya L. Sharma,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,2,279.0,558.0,480.05,77.95,North,Delhi,UPI
+ORD-100059,2023-02-18,C1022,Sneha R. Kulkarni,Female,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,2,216.0,432.0,315.23,116.77,South,Karnataka,UPI
+ORD-100060,2023-02-19,C1102,Ananya F. Pillai,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,6,67.0,402.0,365.85,36.15,South,Telangana,UPI
+ORD-100061,2023-02-19,C1131,Fatima A. Reddy,Female,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,2,94.0,188.0,145.77,42.23,West,Rajasthan,Credit Card
+ORD-100062,2023-02-19,C1163,Manish Q. Reddy,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,1,90.0,90.0,70.26,19.74,West,Rajasthan,Credit Card
+ORD-100063,2023-02-19,C1244,Ankit L. Joshi,Male,P114,Whole Wheat Atta (10 kg),Staples & Grains,Rice & Flour,1,482.0,482.0,449.91,32.09,South,Telangana,Credit Card
+ORD-100064,2023-02-19,C1296,Riya L. Sharma,Female,P147,Face Wash (100 ml),Personal Care,Skin Care,3,185.0,555.0,366.36,188.64,North,Delhi,UPI
+ORD-100065,2023-02-20,C1304,Gaurav P. Patel,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,5,68.0,340.0,270.09,69.91,South,Telangana,Debit Card
+ORD-100066,2023-02-20,C1167,Imran S. Nair,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,2,266.0,532.0,427.85,104.15,West,Rajasthan,Cash
+ORD-100067,2023-02-20,C1281,Vivaan K. Reddy,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,3,152.0,456.0,348.18,107.82,South,Kerala,UPI
+ORD-100068,2023-02-20,C1143,Fatima G. Pillai,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,4,93.0,372.0,295.61,76.39,West,Gujarat,Net Banking
+ORD-100069,2023-02-24,C1299,Gaurav G. Mishra,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,2,237.0,474.0,322.17,151.83,West,Gujarat,Cash
+ORD-100070,2023-02-26,C1148,Ananya P. Joshi,Female,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,2,224.0,448.0,296.38,151.62,East,Bihar,Credit Card
+ORD-100071,2023-02-27,C1197,Priya U. Das,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,55.0,55.0,42.5,12.5,South,Kerala,UPI
+ORD-100072,2023-03-01,C1123,Diya W. Banerjee,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,2,283.0,566.0,476.51,89.49,East,Odisha,UPI
+ORD-100073,2023-03-03,C1167,Imran S. Nair,Male,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,4,186.0,744.0,572.52,171.48,West,Rajasthan,Debit Card
+ORD-100074,2023-03-04,C1160,Nandini V. Joshi,Female,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,2,194.0,388.0,287.49,100.51,East,Bihar,Cash
+ORD-100075,2023-03-05,C1251,Nikhil I. Khan,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,2,184.0,368.0,234.86,133.14,East,West Bengal,Cash
+ORD-100076,2023-03-06,C1102,Ananya F. Pillai,Female,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,8,38.0,304.0,293.99,10.01,South,Telangana,Net Banking
+ORD-100077,2023-03-07,C1165,Aarav E. Verma,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,1,68.0,68.0,53.09,14.91,Central,Chhattisgarh,UPI
+ORD-100078,2023-03-07,C1279,Aarav W. Das,Male,P119,Cola (2 L),Beverages,Soft Drinks,3,93.0,279.0,199.53,79.47,South,Kerala,UPI
+ORD-100079,2023-03-07,C1268,Neha X. Iyer,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,3,246.0,738.0,462.75,275.25,South,Karnataka,Cash
+ORD-100080,2023-03-07,C1311,Rahul M. Das,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,1,22.0,22.0,17.39,4.61,South,Tamil Nadu,Cash
+ORD-100081,2023-03-10,C1106,Manish H. Sharma,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,3,132.0,396.0,367.9,28.1,South,Karnataka,Credit Card
+ORD-100082,2023-03-11,C1112,Imran X. Sharma,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,6,22.0,132.0,99.36,32.64,South,Telangana,Debit Card
+ORD-100083,2023-03-15,C1235,Aditya A. Singh,Male,P121,Orange Juice (1 L),Beverages,Juices,2,121.0,242.0,165.88,76.12,North,Haryana,Debit Card
+ORD-100084,2023-03-15,C1131,Fatima A. Reddy,Female,P121,Orange Juice (1 L),Beverages,Juices,5,123.0,615.0,452.54,162.46,West,Rajasthan,UPI
+ORD-100085,2023-03-16,C1009,Neha E. Mishra,Female,P122,Packaged Water (12 x 1 L),Beverages,Water,1,172.0,172.0,134.79,37.21,South,Karnataka,UPI
+ORD-100086,2023-03-17,C1285,Manish M. Verma,Male,P121,Orange Juice (1 L),Beverages,Juices,3,121.0,363.0,260.29,102.71,North,Uttar Pradesh,UPI
+ORD-100087,2023-03-18,C1033,Siddharth Q. Iyer,Male,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,2,192.0,384.0,290.9,93.1,East,Odisha,UPI
+ORD-100088,2023-03-19,C1271,Aditya S. Gupta,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,5,55.0,275.0,227.37,47.63,North,Delhi,UPI
+ORD-100089,2023-03-19,C1131,Fatima A. Reddy,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,4,127.0,508.0,377.83,130.17,West,Rajasthan,Credit Card
+ORD-100090,2023-03-20,C1184,Rohan H. Das,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,48.0,96.0,92.03,3.97,West,Maharashtra,UPI
+ORD-100091,2023-03-21,C1254,Ananya D. Pillai,Female,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,1,60.0,60.0,48.55,11.45,West,Maharashtra,Credit Card
+ORD-100092,2023-03-22,C1131,Fatima A. Reddy,Female,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,4,95.0,380.0,315.45,64.55,West,Rajasthan,Net Banking
+ORD-100093,2023-03-23,C1194,Aditi Z. Das,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,4,140.0,560.0,424.2,135.8,Central,Madhya Pradesh,UPI
+ORD-100094,2023-03-23,C1055,Manish O. Das,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,4,151.0,604.0,455.74,148.26,West,Maharashtra,UPI
+ORD-100095,2023-03-24,C1078,Meera T. Das,Female,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,2,38.0,76.0,73.84,2.16,South,Telangana,Cash
+ORD-100096,2023-03-25,C1271,Aditya S. Gupta,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,4,170.0,680.0,533.51,146.49,North,Delhi,UPI
+ORD-100097,2023-03-29,C1084,Aditi J. Joshi,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,1,91.0,91.0,68.2,22.8,North,Punjab,Credit Card
+ORD-100098,2023-03-30,C1317,Arjun C. Sharma,Male,P119,Cola (2 L),Beverages,Soft Drinks,5,92.0,460.0,305.37,154.63,North,Delhi,UPI
+ORD-100099,2023-03-31,C1263,Aarav O. Nair,Male,P133,Corn Flakes (475 g),Bakery & Breakfast,Cereals,4,205.0,820.0,617.38,202.62,Central,Madhya Pradesh,Cash
+ORD-100100,2023-03-31,C1033,Siddharth Q. Iyer,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,54.0,54.0,42.54,11.46,East,Odisha,Credit Card
+ORD-100101,2023-03-31,C1167,Imran S. Nair,Male,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,6,24.0,144.0,135.64,8.36,West,Rajasthan,Credit Card
+ORD-100102,2023-04-02,C1033,Siddharth Q. Iyer,Male,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,1,129.0,129.0,96.67,32.33,East,Odisha,Unknown
+ORD-100103,2023-04-04,C1111,Harsh Q. Singh,Male,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,2,25.0,50.0,48.47,1.53,West,Maharashtra,Cash
+ORD-100104,2023-04-04,C1312,Meera T. Patel,Female,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,3,44.0,132.0,109.61,22.39,South,Kerala,Debit Card
+ORD-100105,2023-04-08,C1292,Zoya J. Joshi,Female,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,3,215.0,645.0,445.26,199.74,South,Kerala,UPI
+ORD-100106,2023-04-08,C1199,Aditya I. Nair,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,3,49.0,147.0,101.44,45.56,West,Rajasthan,UPI
+ORD-100107,2023-04-09,C1047,Manish K. Mehta,Male,P144,Deodorant (150 ml),Personal Care,Fragrance,3,177.0,531.0,309.33,221.67,South,Telangana,Cash
+ORD-100108,2023-04-09,C1117,Vivaan G. Das,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,2,243.0,486.0,336.06,149.94,North,Haryana,UPI
+ORD-100109,2023-04-09,C1020,Harsh D. Yadav,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,6,56.0,336.0,256.37,79.63,South,Telangana,UPI
+ORD-100110,2023-04-10,C1020,Harsh D. Yadav,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,2,229.0,458.0,325.0,133.0,South,Telangana,Cash
+ORD-100111,2023-04-10,C1116,Neha Z. Verma,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,4,23.0,92.0,72.87,19.13,North,Haryana,Credit Card
+ORD-100112,2023-04-11,C1192,Kabir L. Iyer,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,3,163.0,489.0,377.01,111.99,South,Kerala,Net Banking
+ORD-100113,2023-04-11,C1146,Varun B. Mishra,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,2,22.0,44.0,34.67,9.33,East,Odisha,Cash
+ORD-100114,2023-04-12,C1136,Harsh J. Sharma,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,7,72.0,504.0,402.15,101.85,South,Kerala,Cash
+ORD-100115,2023-04-13,C1296,Riya L. Sharma,Female,P145,Toothpaste (200 g),Personal Care,Oral Care,3,116.0,348.0,241.95,106.05,North,Delhi,UPI
+ORD-100116,2023-04-14,C1074,Pooja R. Mishra,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,5,82.0,410.0,380.65,29.35,South,Kerala,Cash
+ORD-100117,2023-04-16,C1254,Ananya D. Pillai,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,3,272.0,816.0,711.35,104.65,West,Maharashtra,Cash
+ORD-100118,2023-04-16,C1221,Pooja G. Reddy,Female,P119,Cola (2 L),Beverages,Soft Drinks,6,98.0,588.0,426.14,161.86,North,Haryana,Net Banking
+ORD-100119,2023-04-18,C1197,Priya U. Das,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,55.0,55.0,42.61,12.39,South,Kerala,UPI
+ORD-100120,2023-04-19,C1159,Imran O. Sharma,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,1,248.0,248.0,169.87,78.13,Central,Madhya Pradesh,UPI
+ORD-100121,2023-04-20,C1247,Nikhil G. Reddy,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,2,155.0,310.0,232.06,77.94,West,Rajasthan,Cash
+ORD-100122,2023-04-20,C1184,Rohan H. Das,Male,P119,Cola (2 L),Beverages,Soft Drinks,3,93.0,279.0,193.29,85.71,West,Maharashtra,Net Banking
+ORD-100123,2023-04-21,C1102,Ananya F. Pillai,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,311.0,933.0,591.14,341.86,South,Telangana,Debit Card
+ORD-100124,2023-04-23,C1077,Arjun M. Kulkarni,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,2,22.0,44.0,33.03,10.97,North,Punjab,Net Banking
+ORD-100125,2023-04-25,C1028,Rohan H. Patel,Male,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,3,24.0,72.0,68.94,3.06,West,Gujarat,Debit Card
+ORD-100126,2023-04-25,C1229,Nandini K. Mehta,Female,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,2,233.0,466.0,332.06,133.94,North,Punjab,Debit Card
+ORD-100127,2023-04-26,C1045,Isha W. Yadav,Female,P121,Orange Juice (1 L),Beverages,Juices,3,120.0,360.0,256.82,103.18,South,Kerala,UPI
+ORD-100128,2023-04-26,C1252,Shruti P. Kulkarni,Female,P123,Green Tea (25 bags),Beverages,Tea & Coffee,3,157.0,471.0,321.9,149.1,West,Maharashtra,Cash
+ORD-100129,2023-04-27,C1290,Karan V. Patel,Male,P133,Corn Flakes (475 g),Bakery & Breakfast,Cereals,2,208.0,416.0,308.95,107.05,Central,Chhattisgarh,UPI
+ORD-100130,2023-04-27,C1004,Meera V. Chauhan,Female,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,1,190.0,190.0,133.52,56.48,East,Bihar,Net Banking
+ORD-100131,2023-04-29,C1027,Ananya A. Pillai,Female,P122,Packaged Water (12 x 1 L),Beverages,Water,3,169.0,507.0,385.42,121.58,East,Odisha,Credit Card
+ORD-100132,2023-04-29,C1191,Manish E. Mehta,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,55.0,55.0,44.51,10.49,East,West Bengal,UPI
+ORD-100133,2023-04-30,C1285,Manish M. Verma,Male,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,1,192.0,192.0,145.01,46.99,North,Uttar Pradesh,UPI
+ORD-100134,2023-04-30,C1255,Rohan K. Kulkarni,Male,P131,Sandwich Bread (400 g),Bakery & Breakfast,Bread & Bakery,2,45.0,90.0,77.74,12.26,East,Bihar,UPI
+ORD-100135,2023-04-30,C1247,Nikhil G. Reddy,Male,P119,Cola (2 L),Beverages,Soft Drinks,3,96.0,288.0,212.34,75.66,West,Rajasthan,Debit Card
+ORD-100136,2023-05-01,C1042,Rahul B. Singh,Male,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,3,127.0,381.0,270.87,110.13,West,Maharashtra,Credit Card
+ORD-100137,2023-05-01,C1033,Siddharth Q. Iyer,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,2,107.0,214.0,150.3,63.7,East,Odisha,UPI
+ORD-100138,2023-05-04,C1257,Tanvi Y. Yadav,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,2,240.0,480.0,309.53,170.47,West,Gujarat,Cash
+ORD-100139,2023-05-04,C1195,Aditi G. Iyer,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,1,40.0,40.0,37.44,2.56,East,Bihar,Debit Card
+ORD-100140,2023-05-05,C1005,Ankit C. Pillai,Male,P119,Cola (2 L),Beverages,Soft Drinks,6,95.0,570.0,416.03,153.97,Central,Chhattisgarh,Cash
+ORD-100141,2023-05-05,C1077,Arjun M. Kulkarni,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,4,107.0,428.0,288.13,139.87,North,Punjab,Cash
+ORD-100142,2023-05-05,C1022,Sneha R. Kulkarni,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,6,56.0,336.0,233.45,102.55,South,Karnataka,Credit Card
+ORD-100143,2023-05-06,C1074,Pooja R. Mishra,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,5,86.0,430.0,389.32,40.68,South,Kerala,Cash
+ORD-100144,2023-05-06,C1262,Shruti H. Kulkarni,Female,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,4,102.0,408.0,316.71,91.29,North,Punjab,UPI
+ORD-100145,2023-05-06,C1167,Imran S. Nair,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,3,22.0,66.0,49.21,16.79,West,Rajasthan,Net Banking
+ORD-100146,2023-05-07,C1147,Aditya I. Mehta,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,6,22.0,132.0,100.77,31.23,West,Rajasthan,Cash
+ORD-100147,2023-05-07,C1037,Arjun S. Chauhan,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,4,137.0,548.0,418.85,129.15,South,Telangana,Cash
+ORD-100148,2023-05-08,C1211,Karan O. Iyer,Male,P148,Hand Wash (500 ml),Personal Care,Hand & Body,3,118.0,354.0,263.6,90.4,North,Punjab,Debit Card
+ORD-100149,2023-05-09,C1104,Aditi T. Mishra,Female,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,3,165.0,495.0,343.76,151.24,South,Karnataka,Debit Card
+ORD-100150,2023-05-09,C1026,Rahul T. Verma,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,48.0,96.0,92.35,3.65,South,Karnataka,UPI
+ORD-100151,2023-05-09,C1213,Imran C. Verma,Male,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,2,168.0,336.0,241.7,94.3,South,Tamil Nadu,UPI
+ORD-100152,2023-05-09,C1159,Imran O. Sharma,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,1,22.0,22.0,16.28,5.72,Central,Madhya Pradesh,Cash
+ORD-100153,2023-05-09,C1216,Kabir X. Gupta,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,3,57.0,171.0,117.42,53.58,North,Uttar Pradesh,Cash
+ORD-100154,2023-05-09,C1078,Meera T. Das,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,4,22.0,88.0,62.5,25.5,South,Telangana,Cash
+ORD-100155,2023-05-10,C1229,Nandini K. Mehta,Female,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,2,113.0,226.0,144.18,81.82,North,Punjab,UPI
+ORD-100156,2023-05-10,C1055,Manish O. Das,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,1,37.0,37.0,34.79,2.21,West,Maharashtra,Cash
+ORD-100157,2023-05-10,C1124,Vivaan D. Pillai,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,4,171.0,684.0,521.64,162.36,West,Rajasthan,Credit Card
+ORD-100158,2023-05-14,C1260,Shruti T. Verma,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,4,53.0,212.0,161.64,50.36,North,Punjab,Debit Card
+ORD-100159,2023-05-15,C1221,Pooja G. Reddy,Female,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,7,71.0,497.0,385.85,111.15,North,Haryana,Credit Card
+ORD-100160,2023-05-15,C1022,Sneha R. Kulkarni,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,2,91.0,182.0,150.43,31.57,South,Karnataka,Debit Card
+ORD-100161,2023-05-15,C1265,Diya C. Kulkarni,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,283.0,283.0,244.04,38.96,North,Haryana,Debit Card
+ORD-100162,2023-05-15,C1106,Manish H. Sharma,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,4,106.0,424.0,300.36,123.64,South,Karnataka,UPI
+ORD-100163,2023-05-16,C1239,Nandini C. Kulkarni,Female,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,2,186.0,372.0,277.17,94.83,West,Rajasthan,Cash
+ORD-100164,2023-05-16,C1279,Aarav W. Das,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,2,254.0,508.0,386.5,121.5,South,Kerala,Debit Card
+ORD-100165,2023-05-17,C1178,Priya R. Verma,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,310.0,930.0,636.12,293.88,South,Tamil Nadu,Cash
+ORD-100166,2023-05-17,C1115,Neha S. Patel,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,2,245.0,490.0,338.35,151.65,East,West Bengal,Cash
+ORD-100167,2023-05-20,C1057,Neha C. Banerjee,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,4,129.0,516.0,387.47,128.53,South,Telangana,Cash
+ORD-100168,2023-05-20,C1253,Harsh W. Das,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,2,305.0,610.0,385.62,224.38,West,Rajasthan,UPI
+ORD-100169,2023-05-21,C1188,Riya J. Khan,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,2,50.0,100.0,68.97,31.03,West,Rajasthan,Debit Card
+ORD-100170,2023-05-21,C1028,Rohan H. Patel,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,3,239.0,717.0,514.4,202.6,West,Gujarat,Cash
+ORD-100171,2023-05-22,C1146,Varun B. Mishra,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,4,45.0,180.0,144.24,35.76,East,Odisha,Credit Card
+ORD-100172,2023-05-22,C1005,Ankit C. Pillai,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,2,103.0,206.0,153.22,52.78,Central,Chhattisgarh,Cash
+ORD-100173,2023-05-24,C1102,Ananya F. Pillai,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,3,271.0,813.0,715.23,97.77,South,Telangana,Cash
+ORD-100174,2023-05-25,C1001,Siddharth A. Nair,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,6,68.0,408.0,320.09,87.91,North,Delhi,Debit Card
+ORD-100175,2023-05-27,C1092,Ananya N. Reddy,Female,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,4,105.0,420.0,326.14,93.86,West,Rajasthan,Debit Card
+ORD-100176,2023-05-27,C1041,Shruti U. Reddy,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,1,82.0,82.0,76.84,5.16,West,Rajasthan,Credit Card
+ORD-100177,2023-05-28,C1022,Sneha R. Kulkarni,Female,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,1,96.0,96.0,75.32,20.68,South,Karnataka,Net Banking
+ORD-100178,2023-05-29,C1131,Fatima A. Reddy,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,6,66.0,396.0,347.35,48.65,West,Rajasthan,Cash
+ORD-100179,2023-05-29,C1308,Aditi R. Verma,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,277.0,277.0,245.43,31.57,South,Tamil Nadu,UPI
+ORD-100180,2023-05-31,C1268,Neha X. Iyer,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,314.0,314.0,203.6,110.4,South,Karnataka,UPI
+ORD-100181,2023-05-31,C1041,Shruti U. Reddy,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,4,54.0,216.0,169.56,46.44,West,Rajasthan,UPI
+ORD-100182,2023-06-02,C1085,Siddharth Q. Iyer,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,5,57.0,285.0,190.07,94.93,West,Gujarat,Credit Card
+ORD-100183,2023-06-02,C1007,Arjun Q. Reddy,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,3,40.0,120.0,115.89,4.11,West,Rajasthan,UPI
+ORD-100184,2023-06-04,C1139,Aarav E. Yadav,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,5,55.0,275.0,187.6,87.4,West,Gujarat,UPI
+ORD-100185,2023-06-05,C1185,Aditya O. Banerjee,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,1,241.0,241.0,172.49,68.51,West,Maharashtra,Net Banking
+ORD-100186,2023-06-06,C1131,Fatima A. Reddy,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,2,254.0,508.0,378.77,129.23,West,Rajasthan,Debit Card
+ORD-100187,2023-06-07,C1312,Meera T. Patel,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,2,89.0,178.0,144.94,33.06,South,Kerala,Net Banking
+ORD-100188,2023-06-09,C1070,Pooja P. Nair,Female,P148,Hand Wash (500 ml),Personal Care,Hand & Body,3,119.0,357.0,268.52,88.48,West,Rajasthan,UPI
+ORD-100189,2023-06-09,C1221,Pooja G. Reddy,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,40.0,200.0,184.87,15.13,North,Haryana,Net Banking
+ORD-100190,2023-06-09,C1106,Manish H. Sharma,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,3,110.0,330.0,204.46,125.54,South,Karnataka,Cash
+ORD-100191,2023-06-10,C1307,Arjun K. Reddy,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,1,106.0,106.0,75.23,30.77,West,Gujarat,Debit Card
+ORD-100192,2023-06-10,C1027,Ananya A. Pillai,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,3,49.0,147.0,139.9,7.1,East,Odisha,UPI
+ORD-100193,2023-06-10,C1279,Aarav W. Das,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,1,171.0,171.0,132.94,38.06,South,Kerala,Net Banking
+ORD-100194,2023-06-10,C1033,Siddharth Q. Iyer,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,1,48.0,48.0,45.69,2.31,East,Odisha,Credit Card
+ORD-100195,2023-06-10,C1088,Aditi L. Nair,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,3,56.0,168.0,109.56,58.44,North,Delhi,UPI
+ORD-100196,2023-06-10,C1319,Siddharth Q. Patel,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,2,250.0,500.0,319.94,180.06,West,Gujarat,Cash
+ORD-100197,2023-06-11,C1041,Shruti U. Reddy,Female,P122,Packaged Water (12 x 1 L),Beverages,Water,1,165.0,165.0,122.12,42.88,West,Rajasthan,UPI
+ORD-100198,2023-06-12,C1149,Neha W. Joshi,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,2,56.0,112.0,93.95,18.05,West,Gujarat,UPI
+ORD-100199,2023-06-12,C1169,Nandini G. Mehta,Female,P144,Deodorant (150 ml),Personal Care,Fragrance,3,177.0,531.0,355.14,175.86,North,Haryana,Debit Card
+ORD-100200,2023-06-13,C1214,Varun J. Khan,Male,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,2,60.0,120.0,96.53,23.47,West,Gujarat,UPI
+ORD-100201,2023-06-15,C1051,Rahul M. Nair,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,1,40.0,40.0,38.28,1.72,North,Delhi,UPI
+ORD-100202,2023-06-16,C1033,Siddharth Q. Iyer,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,3,229.0,687.0,475.48,211.52,East,Odisha,UPI
+ORD-100203,2023-06-17,C1292,Zoya J. Joshi,Female,P114,Whole Wheat Atta (10 kg),Staples & Grains,Rice & Flour,2,493.0,986.0,917.21,68.79,South,Kerala,Credit Card
+ORD-100204,2023-06-17,C1225,Gaurav I. Das,Male,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,2,192.0,384.0,272.93,111.07,North,Haryana,UPI
+ORD-100205,2023-06-18,C1156,Priya T. Verma,Female,P144,Deodorant (150 ml),Personal Care,Fragrance,3,185.0,555.0,354.7,200.3,East,Bihar,Credit Card
+ORD-100206,2023-06-18,C1263,Aarav O. Nair,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,1,266.0,266.0,197.24,68.76,Central,Madhya Pradesh,Cash
+ORD-100207,2023-06-19,C1133,Isha O. Mishra,Female,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,4,71.0,284.0,217.52,66.48,West,Rajasthan,UPI
+ORD-100208,2023-06-19,C1251,Nikhil I. Khan,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,1,166.0,166.0,123.57,42.43,East,West Bengal,UPI
+ORD-100210,2023-06-22,C1003,Siddharth O. Chauhan,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,3,104.0,312.0,234.33,77.67,South,Telangana,Credit Card
+ORD-100211,2023-06-25,C1039,Tanvi G. Mishra,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,616.0,616.0,562.21,53.79,East,West Bengal,Credit Card
+ORD-100212,2023-06-27,C1131,Fatima A. Reddy,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,55.0,55.0,44.41,10.59,West,Rajasthan,Cash
+ORD-100213,2023-06-27,C1088,Aditi L. Nair,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,3,243.0,729.0,444.27,284.73,North,Delhi,Net Banking
+ORD-100214,2023-06-27,C1009,Neha E. Mishra,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,5,83.0,415.0,388.78,26.22,South,Karnataka,UPI
+ORD-100215,2023-06-28,C1149,Neha W. Joshi,Female,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,5,39.0,195.0,187.53,7.47,West,Gujarat,Cash
+ORD-100216,2023-06-29,C1190,Aditya X. Singh,Male,P145,Toothpaste (200 g),Personal Care,Oral Care,5,118.0,590.0,433.55,156.45,South,Karnataka,Net Banking
+ORD-100217,2023-06-29,C1148,Ananya P. Joshi,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,4,22.0,88.0,65.71,22.29,East,Bihar,Credit Card
+ORD-100218,2023-06-30,C1016,Isha B. Sharma,Female,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,1,168.0,168.0,115.79,52.21,South,Kerala,Credit Card
+ORD-100219,2023-06-30,C1163,Manish Q. Reddy,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,4,90.0,360.0,295.2,64.8,West,Rajasthan,UPI
+ORD-100220,2023-07-01,C1010,Meera L. Iyer,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,4,48.0,192.0,183.13,8.87,West,Rajasthan,Cash
+ORD-100221,2023-07-02,C1033,Siddharth Q. Iyer,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,5,51.0,255.0,154.83,100.17,East,Odisha,UPI
+ORD-100222,2023-07-05,C1131,Fatima A. Reddy,Female,P122,Packaged Water (12 x 1 L),Beverages,Water,2,172.0,344.0,253.92,90.08,West,Rajasthan,Cash
+ORD-100223,2023-07-06,C1253,Harsh W. Das,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,3,22.0,66.0,50.25,15.75,West,Rajasthan,Cash
+ORD-100224,2023-07-06,C1263,Aarav O. Nair,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,3,138.0,414.0,392.45,21.55,Central,Madhya Pradesh,UPI
+ORD-100225,2023-07-06,C1101,Kavya Y. Reddy,Female,P131,Sandwich Bread (400 g),Bakery & Breakfast,Bread & Bakery,2,46.0,92.0,79.58,12.42,West,Rajasthan,UPI
+ORD-100226,2023-07-07,C1194,Aditi Z. Das,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,9,70.0,630.0,561.11,68.89,Central,Madhya Pradesh,UPI
+ORD-100227,2023-07-07,C1285,Manish M. Verma,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,4,113.0,452.0,278.55,173.45,North,Uttar Pradesh,UPI
+ORD-100228,2023-07-08,C1145,Shruti U. Patel,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,177.0,531.0,312.07,218.93,Central,Madhya Pradesh,UPI
+ORD-100229,2023-07-08,C1279,Aarav W. Das,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,307.0,921.0,615.71,305.29,South,Kerala,UPI
+ORD-100230,2023-07-09,C1173,Ankit I. Mehta,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,1,178.0,178.0,105.79,72.21,East,West Bengal,Debit Card
+ORD-100231,2023-07-09,C1117,Vivaan G. Das,Male,P145,Toothpaste (200 g),Personal Care,Oral Care,1,120.0,120.0,87.9,32.1,North,Haryana,UPI
+ORD-100232,2023-07-10,C1022,Sneha R. Kulkarni,Female,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,5,25.0,125.0,119.22,5.78,South,Karnataka,Debit Card
+ORD-100233,2023-07-12,C1238,Manish V. Verma,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,3,163.0,489.0,370.23,118.77,North,Uttar Pradesh,UPI
+ORD-100234,2023-07-12,C1276,Ankit B. Joshi,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,3,51.0,153.0,95.3,57.7,South,Karnataka,Net Banking
+ORD-100235,2023-07-12,C1131,Fatima A. Reddy,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,617.0,617.0,559.4,57.6,West,Rajasthan,Credit Card
+ORD-100236,2023-07-13,C1162,Siddharth J. Iyer,Male,P144,Deodorant (150 ml),Personal Care,Fragrance,1,179.0,179.0,111.73,67.27,East,Odisha,Cash
+ORD-100237,2023-07-13,C1131,Fatima A. Reddy,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,3,143.0,429.0,316.58,112.42,West,Rajasthan,UPI
+ORD-100238,2023-07-14,C1059,Rohan Q. Pillai,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,2,83.0,166.0,149.73,16.27,West,Gujarat,Cash
+ORD-100239,2023-07-14,C1132,Siddharth H. Nair,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,3,140.0,420.0,318.65,101.35,North,Haryana,Cash
+ORD-100240,2023-07-16,C1005,Ankit C. Pillai,Male,P147,Face Wash (100 ml),Personal Care,Skin Care,2,194.0,388.0,239.97,148.03,Central,Chhattisgarh,Debit Card
+ORD-100241,2023-07-16,C1151,Kavya K. Singh,Female,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,1,175.0,175.0,131.5,43.5,South,Kerala,UPI
+ORD-100242,2023-07-18,C1301,Isha U. Pillai,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,1,69.0,69.0,61.26,7.74,North,Punjab,Debit Card
+ORD-100243,2023-07-19,C1148,Ananya P. Joshi,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,47.0,94.0,91.5,2.5,East,Bihar,UPI
+ORD-100244,2023-07-19,C1297,Rohan S. Gupta,Male,P142,Garbage Bags (30 pcs),Household Care,Disposables,1,141.0,141.0,102.73,38.27,West,Gujarat,Unknown
+ORD-100245,2023-07-19,C1221,Pooja G. Reddy,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,4,53.0,212.0,142.45,69.55,North,Haryana,Credit Card
+ORD-100246,2023-07-23,C1271,Aditya S. Gupta,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,8,70.0,560.0,413.92,146.08,North,Delhi,UPI
+ORD-100247,2023-07-23,C1312,Meera T. Patel,Female,P148,Hand Wash (500 ml),Personal Care,Hand & Body,3,122.0,366.0,258.85,107.15,South,Kerala,Credit Card
+ORD-100248,2023-07-25,C1084,Aditi J. Joshi,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,1,238.0,238.0,154.66,83.34,North,Punjab,UPI
+ORD-100249,2023-07-25,C1035,Arjun E. Nair,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,1,39.0,39.0,37.59,1.41,North,Uttar Pradesh,UPI
+ORD-100250,2023-07-26,C1301,Isha U. Pillai,Female,P143,Shampoo (340 ml),Personal Care,Hair Care,2,307.0,614.0,411.93,202.07,North,Punjab,Debit Card
+ORD-100251,2023-07-27,C1033,Siddharth Q. Iyer,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,6,41.0,246.0,234.9,11.1,East,Odisha,UPI
+ORD-100252,2023-07-31,C1131,Fatima A. Reddy,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,2,312.0,624.0,424.09,199.91,West,Rajasthan,UPI
+ORD-100253,2023-07-31,C1148,Ananya P. Joshi,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,2,611.0,1222.0,1134.72,87.28,East,Bihar,UPI
+ORD-100254,2023-08-02,C1102,Ananya F. Pillai,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,280.0,280.0,246.74,33.26,South,Telangana,UPI
+ORD-100255,2023-08-03,C1033,Siddharth Q. Iyer,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,4,56.0,224.0,180.34,43.66,East,Odisha,Net Banking
+ORD-100256,2023-08-05,C1101,Kavya Y. Reddy,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,302.0,302.0,199.49,102.51,West,Rajasthan,Credit Card
+ORD-100257,2023-08-07,C1016,Isha B. Sharma,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,602.0,602.0,557.33,44.67,South,Kerala,UPI
+ORD-100258,2023-08-07,C1246,Arjun Z. Khan,Male,P119,Cola (2 L),Beverages,Soft Drinks,4,93.0,372.0,257.06,114.94,West,Rajasthan,UPI
+ORD-100259,2023-08-07,C1171,Nikhil U. Khan,Male,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,134.0,268.0,195.15,72.85,North,Haryana,Credit Card
+ORD-100260,2023-08-09,C1244,Ankit L. Joshi,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,2,138.0,276.0,263.19,12.81,South,Telangana,UPI
+ORD-100261,2023-08-10,C1083,Manish C. Mehta,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,3,92.0,276.0,212.02,63.98,South,Karnataka,Credit Card
+ORD-100262,2023-08-11,C1047,Manish K. Mehta,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,184.0,552.0,319.51,232.49,South,Telangana,Debit Card
+ORD-100263,2023-08-11,C1106,Manish H. Sharma,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,4,70.0,280.0,211.86,68.14,South,Karnataka,UPI
+ORD-100264,2023-08-11,C1062,Manish L. Sharma,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,311.0,311.0,212.02,98.98,South,Telangana,Debit Card
+ORD-100265,2023-08-12,C1279,Aarav W. Das,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,2,274.0,548.0,493.07,54.93,South,Kerala,UPI
+ORD-100266,2023-08-13,C1254,Ananya D. Pillai,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,5,49.0,245.0,234.31,10.69,West,Maharashtra,Cash
+ORD-100267,2023-08-13,C1131,Fatima A. Reddy,Female,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,4,59.0,236.0,181.87,54.13,West,Rajasthan,Cash
+ORD-100268,2023-08-13,C1102,Ananya F. Pillai,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,1,136.0,136.0,126.55,9.45,South,Telangana,Cash
+ORD-100269,2023-08-14,C1010,Meera L. Iyer,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,615.0,615.0,548.31,66.69,West,Rajasthan,Credit Card
+ORD-100270,2023-08-14,C1022,Sneha R. Kulkarni,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,39.0,78.0,73.72,4.28,South,Karnataka,UPI
+ORD-100271,2023-08-14,C1193,Tanvi S. Patel,Female,P119,Cola (2 L),Beverages,Soft Drinks,1,92.0,92.0,64.98,27.02,North,Punjab,Debit Card
+ORD-100272,2023-08-16,C1295,Priya E. Das,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,4,91.0,364.0,293.16,70.84,North,Haryana,UPI
+ORD-100273,2023-08-16,C1099,Arjun K. Gupta,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,2,180.0,360.0,219.81,140.19,West,Gujarat,UPI
+ORD-100274,2023-08-16,C1102,Ananya F. Pillai,Female,P147,Face Wash (100 ml),Personal Care,Skin Care,3,186.0,558.0,363.12,194.88,South,Telangana,Net Banking
+ORD-100275,2023-08-17,C1187,Gaurav C. Chauhan,Male,P131,Sandwich Bread (400 g),Bakery & Breakfast,Bread & Bakery,1,46.0,46.0,38.43,7.57,South,Telangana,Cash
+ORD-100276,2023-08-19,C1102,Ananya F. Pillai,Female,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,1,110.0,110.0,75.87,34.13,South,Telangana,UPI
+ORD-100277,2023-08-20,C1089,Diya S. Mishra,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,3,54.0,162.0,129.18,32.82,West,Gujarat,Debit Card
+ORD-100278,2023-08-20,C1279,Aarav W. Das,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,2,246.0,492.0,340.39,151.61,South,Kerala,UPI
+ORD-100279,2023-08-20,C1106,Manish H. Sharma,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,2,163.0,326.0,241.44,84.56,South,Karnataka,UPI
+ORD-100280,2023-08-21,C1086,Sneha X. Khan,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,3,268.0,804.0,679.06,124.94,South,Kerala,Cash
+ORD-100281,2023-08-24,C1271,Aditya S. Gupta,Male,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,8,68.0,544.0,488.7,55.3,North,Delhi,Cash
+ORD-100282,2023-08-24,C1133,Isha O. Mishra,Female,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,7,38.0,266.0,257.52,8.48,West,Rajasthan,UPI
+ORD-100283,2023-08-24,C1137,Manish Q. Pillai,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,49.0,98.0,94.19,3.81,North,Delhi,UPI
+ORD-100284,2023-08-25,C1038,Arjun Z. Verma,Male,P115,Toor Dal (1 kg),Staples & Grains,Pulses,4,161.0,644.0,589.88,54.12,Central,Chhattisgarh,UPI
+ORD-100285,2023-08-26,C1190,Aditya X. Singh,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,3,83.0,249.0,235.77,13.23,South,Karnataka,Net Banking
+ORD-100286,2023-08-27,C1273,Isha G. Chauhan,Female,P122,Packaged Water (12 x 1 L),Beverages,Water,2,169.0,338.0,268.3,69.7,South,Telangana,Cash
+ORD-100287,2023-08-27,C1237,Shruti O. Joshi,Female,P121,Orange Juice (1 L),Beverages,Juices,5,120.0,600.0,455.23,144.77,South,Tamil Nadu,Cash
+ORD-100288,2023-08-28,C1285,Manish M. Verma,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,3,48.0,144.0,137.34,6.66,North,Uttar Pradesh,UPI
+ORD-100289,2023-08-29,C1246,Arjun Z. Khan,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,2,253.0,506.0,412.03,93.97,West,Rajasthan,UPI
+ORD-100290,2023-08-29,C1023,Kavya Y. Sharma,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,181.0,543.0,343.66,199.34,South,Telangana,Debit Card
+ORD-100291,2023-08-30,C1077,Arjun M. Kulkarni,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,1,111.0,111.0,77.61,33.39,North,Punjab,UPI
+ORD-100292,2023-08-31,C1113,Kabir E. Pillai,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,4,264.0,1056.0,830.97,225.03,East,Bihar,UPI
+ORD-100293,2023-09-01,C1131,Fatima A. Reddy,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,3,41.0,123.0,113.32,9.68,West,Rajasthan,UPI
+ORD-100294,2023-09-03,C1040,Priya N. Das,Female,P145,Toothpaste (200 g),Personal Care,Oral Care,1,116.0,116.0,79.22,36.78,West,Rajasthan,UPI
+ORD-100295,2023-09-03,C1275,Diya U. Das,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,2,281.0,562.0,487.84,74.16,East,Odisha,Credit Card
+ORD-100296,2023-09-04,C1102,Ananya F. Pillai,Female,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,3,166.0,498.0,339.43,158.57,South,Telangana,Cash
+ORD-100297,2023-09-05,C1156,Priya T. Verma,Female,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,1,188.0,188.0,128.25,59.75,East,Bihar,UPI
+ORD-100298,2023-09-05,C1128,Tanvi F. Reddy,Female,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,2,233.0,466.0,323.0,143.0,West,Maharashtra,UPI
+ORD-100299,2023-09-07,C1235,Aditya A. Singh,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,4,153.0,612.0,439.05,172.95,North,Haryana,UPI
+ORD-100300,2023-09-09,C1033,Siddharth Q. Iyer,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,3,41.0,123.0,116.27,6.73,East,Odisha,UPI
+ORD-100301,2023-09-10,C1102,Ananya F. Pillai,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,10,67.0,670.0,590.38,79.62,South,Telangana,Cash
+ORD-100302,2023-09-10,C1252,Shruti P. Kulkarni,Female,P115,Toor Dal (1 kg),Staples & Grains,Pulses,3,161.0,483.0,445.38,37.62,West,Maharashtra,UPI
+ORD-100303,2023-09-10,C1194,Aditi Z. Das,Female,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,4,109.0,436.0,298.54,137.46,Central,Madhya Pradesh,UPI
+ORD-100304,2023-09-10,C1302,Priya B. Das,Female,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,1,24.0,24.0,22.73,1.27,Central,Madhya Pradesh,UPI
+ORD-100305,2023-09-10,C1101,Kavya Y. Reddy,Female,P148,Hand Wash (500 ml),Personal Care,Hand & Body,1,122.0,122.0,85.39,36.61,West,Rajasthan,UPI
+ORD-100306,2023-09-13,C1151,Kavya K. Singh,Female,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,3,166.0,498.0,369.38,128.62,South,Kerala,Cash
+ORD-100307,2023-09-16,C1033,Siddharth Q. Iyer,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,4,44.0,176.0,153.92,22.08,East,Odisha,Debit Card
+ORD-100308,2023-09-18,C1025,Ankit M. Chauhan,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,6,37.0,222.0,217.46,4.54,West,Maharashtra,Cash
+ORD-100309,2023-09-19,C1057,Neha C. Banerjee,Female,P145,Toothpaste (200 g),Personal Care,Oral Care,1,122.0,122.0,81.68,40.32,South,Telangana,Credit Card
+ORD-100310,2023-09-20,C1061,Nikhil E. Reddy,Male,P119,Cola (2 L),Beverages,Soft Drinks,6,94.0,564.0,375.0,189.0,North,Punjab,UPI
+ORD-100311,2023-09-21,C1252,Shruti P. Kulkarni,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,314.0,314.0,201.84,112.16,West,Maharashtra,UPI
+ORD-100312,2023-09-22,C1033,Siddharth Q. Iyer,Male,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,133.0,266.0,185.77,80.23,East,Odisha,Credit Card
+ORD-100313,2023-09-23,C1285,Manish M. Verma,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,4,261.0,1044.0,803.84,240.16,North,Uttar Pradesh,UPI
+ORD-100314,2023-09-24,C1252,Shruti P. Kulkarni,Female,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,4,106.0,424.0,318.28,105.72,West,Maharashtra,UPI
+ORD-100315,2023-09-24,C1131,Fatima A. Reddy,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,182.0,546.0,347.24,198.76,West,Rajasthan,UPI
+ORD-100316,2023-09-25,C1131,Fatima A. Reddy,Female,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,1,195.0,195.0,141.09,53.91,West,Rajasthan,Cash
+ORD-100317,2023-09-25,C1285,Manish M. Verma,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,1,22.0,22.0,17.06,4.94,North,Uttar Pradesh,UPI
+ORD-100318,2023-09-26,C1131,Fatima A. Reddy,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,2,259.0,518.0,403.52,114.48,West,Rajasthan,Net Banking
+ORD-100319,2023-09-26,C1017,Rohan I. Das,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,630.0,630.0,563.26,66.74,Central,Madhya Pradesh,UPI
+ORD-100320,2023-09-27,C1294,Kavya X. Chauhan,Female,P119,Cola (2 L),Beverages,Soft Drinks,4,93.0,372.0,247.56,124.44,South,Tamil Nadu,UPI
+ORD-100321,2023-09-27,C1069,Karan I. Das,Male,P114,Whole Wheat Atta (10 kg),Staples & Grains,Rice & Flour,2,485.0,970.0,919.73,50.27,West,Maharashtra,Net Banking
+ORD-100322,2023-09-28,C1033,Siddharth Q. Iyer,Male,P148,Hand Wash (500 ml),Personal Care,Hand & Body,3,121.0,363.0,263.03,99.97,East,Odisha,Cash
+ORD-100323,2023-09-29,C1076,Imran F. Yadav,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,5,184.0,920.0,566.11,353.89,West,Gujarat,Cash
+ORD-100324,2023-09-29,C1285,Manish M. Verma,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,1,88.0,88.0,72.46,15.54,North,Uttar Pradesh,UPI
+ORD-100325,2023-09-29,C1051,Rahul M. Nair,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,2,250.0,500.0,311.51,188.49,North,Delhi,Debit Card
+ORD-100326,2023-09-30,C1262,Shruti H. Kulkarni,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,3,39.0,117.0,112.2,4.8,North,Punjab,Net Banking
+ORD-100327,2023-10-01,C1154,Fatima F. Patel,Female,P133,Corn Flakes (475 g),Bakery & Breakfast,Cereals,3,205.0,615.0,450.67,164.33,North,Haryana,Unknown
+ORD-100328,2023-10-02,C1133,Isha O. Mishra,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,4,143.0,572.0,420.17,151.83,West,Rajasthan,UPI
+ORD-100329,2023-10-02,C1216,Kabir X. Gupta,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,282.0,282.0,244.33,37.67,North,Uttar Pradesh,Cash
+ORD-100330,2023-10-04,C1221,Pooja G. Reddy,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,7,66.0,462.0,423.42,38.58,North,Haryana,Cash
+ORD-100331,2023-10-05,C1280,Harsh D. Yadav,Male,P123,Green Tea (25 bags),Beverages,Tea & Coffee,2,156.0,312.0,205.52,106.48,West,Gujarat,Debit Card
+ORD-100332,2023-10-05,C1074,Pooja R. Mishra,Female,P147,Face Wash (100 ml),Personal Care,Skin Care,3,193.0,579.0,389.11,189.89,South,Kerala,Debit Card
+ORD-100333,2023-10-05,C1205,Gaurav Y. Das,Male,P121,Orange Juice (1 L),Beverages,Juices,2,122.0,244.0,170.98,73.02,East,Odisha,UPI
+ORD-100334,2023-10-06,C1191,Manish E. Mehta,Male,P148,Hand Wash (500 ml),Personal Care,Hand & Body,1,117.0,117.0,87.0,30.0,East,West Bengal,Cash
+ORD-100335,2023-10-06,C1235,Aditya A. Singh,Male,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,3,167.0,501.0,341.59,159.41,North,Haryana,UPI
+ORD-100336,2023-10-06,C1314,Harsh H. Banerjee,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,5,107.0,535.0,340.81,194.19,South,Telangana,Debit Card
+ORD-100337,2023-10-06,C1205,Gaurav Y. Das,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,5,180.0,900.0,586.49,313.51,East,Odisha,UPI
+ORD-100338,2023-10-08,C1301,Isha U. Pillai,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,39.0,78.0,73.09,4.91,North,Punjab,Cash
+ORD-100339,2023-10-08,C1220,Nandini Z. Joshi,Female,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,2,234.0,468.0,311.21,156.79,Central,Madhya Pradesh,Cash
+ORD-100340,2023-10-08,C1239,Nandini C. Kulkarni,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,2,177.0,354.0,216.93,137.07,West,Rajasthan,Credit Card
+ORD-100341,2023-10-09,C1251,Nikhil I. Khan,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,1,176.0,176.0,115.21,60.79,East,West Bengal,Credit Card
+ORD-100342,2023-10-10,C1221,Pooja G. Reddy,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,4,180.0,720.0,409.18,310.82,North,Haryana,Net Banking
+ORD-100343,2023-10-10,C1244,Ankit L. Joshi,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,1,151.0,151.0,108.62,42.38,South,Telangana,UPI
+ORD-100344,2023-10-11,C1235,Aditya A. Singh,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,2,610.0,1220.0,1121.06,98.94,North,Haryana,Debit Card
+ORD-100345,2023-10-12,C1195,Aditi G. Iyer,Female,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,4,70.0,280.0,221.63,58.37,East,Bihar,UPI
+ORD-100346,2023-10-12,C1050,Diya F. Kulkarni,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,4,135.0,540.0,503.34,36.66,West,Maharashtra,UPI
+ORD-100347,2023-10-12,C1280,Harsh D. Yadav,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,2,55.0,110.0,91.0,19.0,West,Gujarat,Debit Card
+ORD-100348,2023-10-12,C1080,Pooja H. Yadav,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,4,185.0,740.0,424.63,315.37,West,Gujarat,UPI
+ORD-100349,2023-10-13,C1022,Sneha R. Kulkarni,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,47.0,94.0,90.06,3.94,South,Karnataka,UPI
+ORD-100350,2023-10-15,C1080,Pooja H. Yadav,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,5,22.0,110.0,82.32,27.68,West,Gujarat,UPI
+ORD-100351,2023-10-16,C1168,Vivaan Z. Joshi,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,2,152.0,304.0,225.71,78.29,South,Telangana,Credit Card
+ORD-100352,2023-10-18,C1087,Arjun E. Mishra,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,3,260.0,780.0,638.73,141.27,West,Maharashtra,Debit Card
+ORD-100353,2023-10-19,C1149,Neha W. Joshi,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,271.0,271.0,235.25,35.75,West,Gujarat,Cash
+ORD-100354,2023-10-19,C1027,Ananya A. Pillai,Female,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,1,93.0,93.0,76.07,16.93,East,Odisha,Credit Card
+ORD-100355,2023-10-19,C1301,Isha U. Pillai,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,1,89.0,89.0,71.59,17.41,North,Punjab,Credit Card
+ORD-100356,2023-10-20,C1189,Imran Q. Mehta,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,3,137.0,411.0,389.67,21.33,West,Maharashtra,Cash
+ORD-100357,2023-10-20,C1312,Meera T. Patel,Female,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,1,193.0,193.0,135.42,57.58,South,Kerala,Cash
+ORD-100358,2023-10-21,C1089,Diya S. Mishra,Female,P122,Packaged Water (12 x 1 L),Beverages,Water,3,172.0,516.0,377.15,138.85,West,Gujarat,Net Banking
+ORD-100359,2023-10-21,C1161,Siddharth C. Yadav,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,7,37.0,259.0,250.65,8.35,North,Punjab,UPI
+ORD-100360,2023-10-21,C1029,Zoya O. Chauhan,Female,P119,Cola (2 L),Beverages,Soft Drinks,5,94.0,470.0,323.42,146.58,West,Gujarat,UPI
+ORD-100361,2023-10-23,C1131,Fatima A. Reddy,Female,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,4,72.0,288.0,208.61,79.39,West,Rajasthan,Net Banking
+ORD-100362,2023-10-24,C1238,Manish V. Verma,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,1,56.0,56.0,38.01,17.99,North,Uttar Pradesh,UPI
+ORD-100363,2023-10-26,C1174,Imran P. Pillai,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,315.0,945.0,584.42,360.58,West,Gujarat,UPI
+ORD-100364,2023-10-26,C1017,Rohan I. Das,Male,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,2,163.0,326.0,224.85,101.15,Central,Madhya Pradesh,Cash
+ORD-100365,2023-10-27,C1101,Kavya Y. Reddy,Female,P114,Whole Wheat Atta (10 kg),Staples & Grains,Rice & Flour,2,480.0,960.0,911.44,48.56,West,Rajasthan,Credit Card
+ORD-100366,2023-10-27,C1152,Karan R. Yadav,Male,P143,Shampoo (340 ml),Personal Care,Hair Care,3,310.0,930.0,636.89,293.11,South,Karnataka,Debit Card
+ORD-100367,2023-10-28,C1260,Shruti T. Verma,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,2,614.0,1228.0,1129.19,98.81,North,Punjab,UPI
+ORD-100368,2023-10-28,C1171,Nikhil U. Khan,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,1,22.0,22.0,17.18,4.82,North,Haryana,Credit Card
+ORD-100369,2023-10-28,C1028,Rohan H. Patel,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,41.0,82.0,77.37,4.63,West,Gujarat,Credit Card
+ORD-100370,2023-10-31,C1144,Ananya N. Chauhan,Female,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,3,46.0,138.0,116.32,21.68,West,Rajasthan,Debit Card
+ORD-100371,2023-10-31,C1195,Aditi G. Iyer,Female,P147,Face Wash (100 ml),Personal Care,Skin Care,2,191.0,382.0,250.82,131.18,East,Bihar,Unknown
+ORD-100372,2023-10-31,C1027,Ananya A. Pillai,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,302.0,906.0,578.91,327.09,East,Odisha,UPI
+ORD-100373,2023-10-31,C1191,Manish E. Mehta,Male,P147,Face Wash (100 ml),Personal Care,Skin Care,3,187.0,561.0,326.76,234.24,East,West Bengal,UPI
+ORD-100374,2023-11-02,C1254,Ananya D. Pillai,Female,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,4,103.0,412.0,296.56,115.44,West,Maharashtra,UPI
+ORD-100375,2023-11-02,C1074,Pooja R. Mishra,Female,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,3,96.0,288.0,243.38,44.62,South,Kerala,Credit Card
+ORD-100376,2023-11-02,C1238,Manish V. Verma,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,5,182.0,910.0,539.22,370.78,North,Uttar Pradesh,Net Banking
+ORD-100377,2023-11-02,C1191,Manish E. Mehta,Male,P123,Green Tea (25 bags),Beverages,Tea & Coffee,2,156.0,312.0,211.05,100.95,East,West Bengal,Cash
+ORD-100378,2023-11-03,C1102,Ananya F. Pillai,Female,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,4,154.0,616.0,478.72,137.28,South,Telangana,Net Banking
+ORD-100379,2023-11-04,C1133,Isha O. Mishra,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,49.0,98.0,94.18,3.82,West,Rajasthan,UPI
+ORD-100380,2023-11-04,C1312,Meera T. Patel,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,1,126.0,126.0,91.84,34.16,South,Kerala,UPI
+ORD-100381,2023-11-05,C1112,Imran X. Sharma,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,5,83.0,415.0,380.16,34.84,South,Telangana,UPI
+ORD-100382,2023-11-05,C1155,Aarav M. Reddy,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,5,22.0,110.0,85.89,24.11,Central,Chhattisgarh,Debit Card
+ORD-100383,2023-11-05,C1112,Imran X. Sharma,Male,P144,Deodorant (150 ml),Personal Care,Fragrance,1,181.0,181.0,112.39,68.61,South,Telangana,Net Banking
+ORD-100384,2023-11-06,C1041,Shruti U. Reddy,Female,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,2,62.0,124.0,93.83,30.17,West,Rajasthan,Cash
+ORD-100385,2023-11-06,C1067,Rahul U. Reddy,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,1,139.0,139.0,128.58,10.42,South,Kerala,Debit Card
+ORD-100386,2023-11-07,C1078,Meera T. Das,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,3,39.0,117.0,112.07,4.93,South,Telangana,Cash
+ORD-100387,2023-11-08,C1131,Fatima A. Reddy,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,5,185.0,925.0,590.42,334.58,West,Rajasthan,Debit Card
+ORD-100388,2023-11-09,C1117,Vivaan G. Das,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,6,57.0,342.0,224.04,117.96,North,Haryana,Debit Card
+ORD-100389,2023-11-09,C1100,Manish R. Banerjee,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,2,138.0,276.0,256.78,19.22,North,Delhi,UPI
+ORD-100390,2023-11-09,C1102,Ananya F. Pillai,Female,P145,Toothpaste (200 g),Personal Care,Oral Care,2,120.0,240.0,169.13,70.87,South,Telangana,Debit Card
+ORD-100391,2023-11-10,C1148,Ananya P. Joshi,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,628.0,628.0,569.05,58.95,East,Bihar,Cash
+ORD-100392,2023-11-11,C1025,Ankit M. Chauhan,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,3,167.0,501.0,373.3,127.7,West,Maharashtra,Debit Card
+ORD-100393,2023-11-11,C1263,Aarav O. Nair,Male,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,1,128.0,128.0,95.66,32.34,Central,Madhya Pradesh,Cash
+ORD-100394,2023-11-12,C1156,Priya T. Verma,Female,P120,Energy Drink (250 ml),Beverages,Soft Drinks,1,123.0,123.0,82.7,40.3,East,Bihar,Debit Card
+ORD-100395,2023-11-12,C1247,Nikhil G. Reddy,Male,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,1,194.0,194.0,134.46,59.54,West,Rajasthan,UPI
+ORD-100396,2023-11-12,C1039,Tanvi G. Mishra,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,2,56.0,112.0,88.77,23.23,East,West Bengal,Cash
+ORD-100397,2023-11-13,C1318,Pooja J. Singh,Female,P143,Shampoo (340 ml),Personal Care,Hair Care,1,303.0,303.0,192.83,110.17,South,Telangana,UPI
+ORD-100398,2023-11-14,C1312,Meera T. Patel,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,4,47.0,188.0,181.26,6.74,South,Kerala,UPI
+ORD-100399,2023-11-14,C1263,Aarav O. Nair,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,309.0,927.0,600.42,326.58,Central,Madhya Pradesh,Net Banking
+ORD-100400,2023-11-14,C1225,Gaurav I. Das,Male,P121,Orange Juice (1 L),Beverages,Juices,3,121.0,363.0,262.07,100.93,North,Haryana,UPI
+ORD-100401,2023-11-15,C1081,Ananya O. Banerjee,Female,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,2,193.0,386.0,283.39,102.61,East,Bihar,Debit Card
+ORD-100402,2023-11-15,C1111,Harsh Q. Singh,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,1,86.0,86.0,78.86,7.14,West,Maharashtra,UPI
+ORD-100403,2023-11-15,C1110,Sneha J. Joshi,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,2,306.0,612.0,371.71,240.29,South,Tamil Nadu,Cash
+ORD-100404,2023-11-15,C1027,Ananya A. Pillai,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,5,184.0,920.0,533.75,386.25,East,Odisha,UPI
+ORD-100405,2023-11-17,C1174,Imran P. Pillai,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,1,39.0,39.0,36.83,2.17,West,Gujarat,Cash
+ORD-100406,2023-11-17,C1073,Arjun K. Das,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,4,258.0,1032.0,811.23,220.77,South,Kerala,Debit Card
+ORD-100407,2023-11-18,C1286,Ananya T. Patel,Female,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,3,155.0,465.0,346.51,118.49,West,Gujarat,Credit Card
+ORD-100408,2023-11-18,C1316,Nikhil V. Banerjee,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,3,154.0,462.0,338.12,123.88,South,Tamil Nadu,Cash
+ORD-100409,2023-11-19,C1137,Manish Q. Pillai,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,3,112.0,336.0,205.83,130.17,North,Delhi,UPI
+ORD-100410,2023-11-20,C1144,Ananya N. Chauhan,Female,P121,Orange Juice (1 L),Beverages,Juices,5,118.0,590.0,408.63,181.37,West,Rajasthan,Cash
+ORD-100411,2023-11-20,C1168,Vivaan Z. Joshi,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,2,144.0,288.0,221.06,66.94,South,Telangana,UPI
+ORD-100412,2023-11-21,C1128,Tanvi F. Reddy,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,1,39.0,39.0,36.59,2.41,West,Maharashtra,UPI
+ORD-100413,2023-11-22,C1001,Siddharth A. Nair,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,3,616.0,1848.0,1673.27,174.73,North,Delhi,UPI
+ORD-100414,2023-11-22,C1023,Kavya Y. Sharma,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,40.0,80.0,76.6,3.4,South,Telangana,Credit Card
+ORD-100415,2023-11-22,C1196,Nikhil N. Reddy,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,2,308.0,616.0,374.0,242.0,Central,Chhattisgarh,Net Banking
+ORD-100416,2023-11-22,C1131,Fatima A. Reddy,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,131.0,262.0,193.66,68.34,West,Rajasthan,Cash
+ORD-100417,2023-11-24,C1033,Siddharth Q. Iyer,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,2,250.0,500.0,322.31,177.69,East,Odisha,UPI
+ORD-100418,2023-11-25,C1076,Imran F. Yadav,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,5,95.0,475.0,394.78,80.22,West,Gujarat,Net Banking
+ORD-100419,2023-11-25,C1086,Sneha X. Khan,Female,P142,Garbage Bags (30 pcs),Household Care,Disposables,3,139.0,417.0,307.67,109.33,South,Kerala,UPI
+ORD-100420,2023-11-25,C1139,Aarav E. Yadav,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,5,22.0,110.0,79.13,30.87,West,Gujarat,Debit Card
+ORD-100421,2023-11-25,C1073,Arjun K. Das,Male,P120,Energy Drink (250 ml),Beverages,Soft Drinks,3,125.0,375.0,253.35,121.65,South,Kerala,UPI
+ORD-100422,2023-11-25,C1104,Aditi T. Mishra,Female,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,1,185.0,185.0,128.18,56.82,South,Karnataka,Cash
+ORD-100423,2023-11-25,C1033,Siddharth Q. Iyer,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,3,244.0,732.0,455.81,276.19,East,Odisha,Net Banking
+ORD-100424,2023-11-26,C1110,Sneha J. Joshi,Female,P122,Packaged Water (12 x 1 L),Beverages,Water,2,167.0,334.0,244.34,89.66,South,Tamil Nadu,Credit Card
+ORD-100425,2023-11-26,C1102,Ananya F. Pillai,Female,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,2,164.0,328.0,231.57,96.43,South,Telangana,UPI
+ORD-100426,2023-11-27,C1315,Manish O. Kulkarni,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,5,49.0,245.0,171.01,73.99,South,Kerala,Debit Card
+ORD-100427,2023-11-29,C1174,Imran P. Pillai,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,3,49.0,147.0,142.18,4.82,West,Gujarat,Net Banking
+ORD-100428,2023-11-30,C1022,Sneha R. Kulkarni,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,41.0,82.0,76.28,5.72,South,Karnataka,Debit Card
+ORD-100429,2023-11-30,C1261,Manish A. Iyer,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,4,50.0,200.0,130.24,69.76,West,Rajasthan,UPI
+ORD-100430,2023-11-30,C1041,Shruti U. Reddy,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,1,184.0,184.0,119.82,64.18,West,Rajasthan,Cash
+ORD-100431,2023-12-01,C1193,Tanvi S. Patel,Female,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,4,59.0,236.0,188.97,47.03,North,Punjab,Debit Card
+ORD-100432,2023-12-02,C1053,Gaurav A. Das,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,185.0,555.0,359.68,195.32,South,Tamil Nadu,Cash
+ORD-100433,2023-12-04,C1102,Ananya F. Pillai,Female,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,2,106.0,212.0,163.36,48.64,South,Telangana,Credit Card
+ORD-100434,2023-12-04,C1218,Kavya L. Gupta,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,2,315.0,630.0,421.54,208.46,North,Uttar Pradesh,Debit Card
+ORD-100435,2023-12-05,C1091,Rohan G. Mehta,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,6,22.0,132.0,101.22,30.78,West,Gujarat,UPI
+ORD-100436,2023-12-07,C1145,Shruti U. Patel,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,3,56.0,168.0,111.65,56.35,Central,Madhya Pradesh,Credit Card
+ORD-100437,2023-12-07,C1031,Aditi C. Das,Female,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,2,150.0,300.0,220.76,79.24,South,Telangana,UPI
+ORD-100439,2023-12-08,C1111,Harsh Q. Singh,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,4,54.0,216.0,175.26,40.74,West,Maharashtra,UPI
+ORD-100440,2023-12-08,C1215,Fatima Q. Mishra,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,56.0,56.0,45.68,10.32,North,Punjab,UPI
+ORD-100441,2023-12-09,C1309,Kabir Y. Mishra,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,2,50.0,100.0,64.17,35.83,West,Maharashtra,Debit Card
+ORD-100442,2023-12-09,C1196,Nikhil N. Reddy,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,4,38.0,152.0,144.84,7.16,Central,Chhattisgarh,Credit Card
+ORD-100443,2023-12-09,C1191,Manish E. Mehta,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,5,183.0,915.0,513.1,401.9,East,West Bengal,Net Banking
+ORD-100444,2023-12-10,C1111,Harsh Q. Singh,Male,P131,Sandwich Bread (400 g),Bakery & Breakfast,Bread & Bakery,3,44.0,132.0,109.73,22.27,West,Maharashtra,Cash
+ORD-100445,2023-12-10,C1134,Rahul V. Nair,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,3,22.0,66.0,47.4,18.6,West,Maharashtra,Credit Card
+ORD-100446,2023-12-10,C1009,Neha E. Mishra,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,1,262.0,262.0,208.21,53.79,South,Karnataka,UPI
+ORD-100447,2023-12-10,C1234,Manish T. Das,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,2,151.0,302.0,232.63,69.37,Central,Madhya Pradesh,UPI
+ORD-100448,2023-12-10,C1106,Manish H. Sharma,Male,P115,Toor Dal (1 kg),Staples & Grains,Pulses,1,163.0,163.0,146.82,16.18,South,Karnataka,Cash
+ORD-100449,2023-12-10,C1239,Nandini C. Kulkarni,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,2,93.0,186.0,144.31,41.69,West,Rajasthan,Cash
+ORD-100450,2023-12-12,C1026,Rahul T. Verma,Male,P145,Toothpaste (200 g),Personal Care,Oral Care,2,118.0,236.0,159.22,76.78,South,Karnataka,UPI
+ORD-100451,2023-12-12,C1035,Arjun E. Nair,Male,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,8,68.0,544.0,480.65,63.35,North,Uttar Pradesh,Cash
+ORD-100452,2023-12-12,C1163,Manish Q. Reddy,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,5,38.0,190.0,186.12,3.88,West,Rajasthan,Cash
+ORD-100453,2023-12-14,C1077,Arjun M. Kulkarni,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,1,183.0,183.0,104.13,78.87,North,Punjab,UPI
+ORD-100454,2023-12-15,C1022,Sneha R. Kulkarni,Female,P147,Face Wash (100 ml),Personal Care,Skin Care,1,187.0,187.0,125.65,61.35,South,Karnataka,Unknown
+ORD-100455,2023-12-15,C1072,Kabir D. Patel,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,1,239.0,239.0,152.92,86.08,West,Rajasthan,Debit Card
+ORD-100456,2023-12-16,C1133,Isha O. Mishra,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,5,53.0,265.0,209.08,55.92,West,Rajasthan,Debit Card
+ORD-100457,2023-12-16,C1189,Imran Q. Mehta,Male,P123,Green Tea (25 bags),Beverages,Tea & Coffee,3,158.0,474.0,308.55,165.45,West,Maharashtra,Net Banking
+ORD-100458,2023-12-16,C1150,Karan D. Mishra,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,41.0,205.0,198.0,7.0,North,Haryana,Credit Card
+ORD-100459,2023-12-17,C1142,Vivaan Z. Chauhan,Male,P121,Orange Juice (1 L),Beverages,Juices,5,119.0,595.0,424.61,170.39,West,Maharashtra,Debit Card
+ORD-100460,2023-12-18,C1028,Rohan H. Patel,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,2,144.0,288.0,224.79,63.21,West,Gujarat,Net Banking
+ORD-100461,2023-12-18,C1169,Nandini G. Mehta,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,6,54.0,324.0,264.64,59.36,North,Haryana,Cash
+ORD-100462,2023-12-19,C1110,Sneha J. Joshi,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,1,51.0,51.0,34.83,16.17,South,Tamil Nadu,UPI
+ORD-100463,2023-12-20,C1263,Aarav O. Nair,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,1,21.0,21.0,15.05,5.95,Central,Madhya Pradesh,Net Banking
+ORD-100464,2023-12-20,C1163,Manish Q. Reddy,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,6,55.0,330.0,258.23,71.77,West,Rajasthan,Credit Card
+ORD-100465,2023-12-22,C1111,Harsh Q. Singh,Male,P119,Cola (2 L),Beverages,Soft Drinks,5,95.0,475.0,334.84,140.16,West,Maharashtra,UPI
+ORD-100466,2023-12-22,C1047,Manish K. Mehta,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,3,56.0,168.0,115.44,52.56,South,Telangana,UPI
+ORD-100467,2023-12-23,C1072,Kabir D. Patel,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,41.0,205.0,192.05,12.95,West,Rajasthan,Credit Card
+ORD-100468,2023-12-23,C1125,Arjun K. Nair,Male,P145,Toothpaste (200 g),Personal Care,Oral Care,5,121.0,605.0,442.25,162.75,West,Maharashtra,Debit Card
+ORD-100469,2023-12-23,C1022,Sneha R. Kulkarni,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,178.0,534.0,301.0,233.0,South,Karnataka,Cash
+ORD-100470,2023-12-23,C1260,Shruti T. Verma,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,54.0,54.0,44.71,9.29,North,Punjab,Cash
+ORD-100471,2023-12-24,C1014,Aditya N. Sharma,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,5,134.0,670.0,626.82,43.18,North,Haryana,Credit Card
+ORD-100472,2023-12-24,C1221,Pooja G. Reddy,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,179.0,537.0,311.11,225.89,North,Haryana,Credit Card
+ORD-100473,2023-12-24,C1033,Siddharth Q. Iyer,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,6,70.0,420.0,329.92,90.08,East,Odisha,Cash
+ORD-100474,2023-12-25,C1273,Isha G. Chauhan,Female,P143,Shampoo (340 ml),Personal Care,Hair Care,1,311.0,311.0,217.13,93.87,South,Telangana,Debit Card
+ORD-100475,2023-12-25,C1171,Nikhil U. Khan,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,3,93.0,279.0,232.49,46.51,North,Haryana,Debit Card
+ORD-100476,2023-12-26,C1239,Nandini C. Kulkarni,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,9,70.0,630.0,564.48,65.52,West,Rajasthan,Cash
+ORD-100477,2023-12-27,C1174,Imran P. Pillai,Male,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,4,194.0,776.0,569.28,206.72,West,Gujarat,Net Banking
+ORD-100478,2023-12-29,C1192,Kabir L. Iyer,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,4,56.0,224.0,171.12,52.88,South,Kerala,Cash
+ORD-100479,2023-12-30,C1293,Rahul Q. Gupta,Male,P147,Face Wash (100 ml),Personal Care,Skin Care,3,190.0,570.0,341.98,228.02,North,Haryana,Cash
+ORD-100480,2023-12-30,C1181,Pooja M. Yadav,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,5,48.0,240.0,232.41,7.59,North,Delhi,Credit Card
+ORD-100481,2023-12-30,C1010,Meera L. Iyer,Female,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,2,97.0,194.0,157.37,36.63,West,Rajasthan,Debit Card
+ORD-100482,2023-12-30,C1042,Rahul B. Singh,Male,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,1,193.0,193.0,144.34,48.66,West,Maharashtra,Cash
+ORD-100483,2023-12-31,C1312,Meera T. Patel,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,277.0,277.0,242.89,34.11,South,Kerala,Cash
+ORD-100484,2023-12-31,C1033,Siddharth Q. Iyer,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,3,282.0,846.0,725.89,120.11,East,Odisha,Debit Card
+ORD-100485,2023-12-31,C1074,Pooja R. Mishra,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,1,22.0,22.0,17.52,4.48,South,Kerala,UPI
+ORD-100486,2024-01-01,C1210,Rohan H. Pillai,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,4,58.0,232.0,183.43,48.57,East,Bihar,UPI
+ORD-100487,2024-01-03,C1148,Ananya P. Joshi,Female,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,2,176.0,352.0,247.89,104.11,East,Bihar,UPI
+ORD-100488,2024-01-03,C1053,Gaurav A. Das,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,1,253.0,253.0,167.35,85.65,South,Tamil Nadu,UPI
+ORD-100489,2024-01-04,C1191,Manish E. Mehta,Male,P144,Deodorant (150 ml),Personal Care,Fragrance,1,186.0,186.0,112.76,73.24,East,West Bengal,UPI
+ORD-100490,2024-01-04,C1188,Riya J. Khan,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,135.0,270.0,200.81,69.19,West,Rajasthan,Credit Card
+ORD-100491,2024-01-04,C1033,Siddharth Q. Iyer,Male,P148,Hand Wash (500 ml),Personal Care,Hand & Body,1,127.0,127.0,96.46,30.54,East,Odisha,Debit Card
+ORD-100492,2024-01-05,C1238,Manish V. Verma,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,2,40.0,80.0,75.73,4.27,North,Uttar Pradesh,UPI
+ORD-100493,2024-01-06,C1120,Rohan B. Verma,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,651.0,651.0,584.5,66.5,West,Gujarat,UPI
+ORD-100494,2024-01-06,C1279,Aarav W. Das,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,3,108.0,324.0,235.73,88.27,South,Kerala,Credit Card
+ORD-100495,2024-01-06,C1078,Meera T. Das,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,4,73.0,292.0,256.16,35.84,South,Telangana,UPI
+ORD-100496,2024-01-06,C1234,Manish T. Das,Male,P119,Cola (2 L),Beverages,Soft Drinks,4,98.0,392.0,258.82,133.18,Central,Madhya Pradesh,Credit Card
+ORD-100497,2024-01-06,C1272,Nikhil Z. Das,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,5,114.0,570.0,350.43,219.57,South,Kerala,Cash
+ORD-100498,2024-01-06,C1154,Fatima F. Patel,Female,P119,Cola (2 L),Beverages,Soft Drinks,6,99.0,594.0,434.58,159.42,North,Haryana,UPI
+ORD-100499,2024-01-07,C1218,Kavya L. Gupta,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,4,50.0,200.0,195.42,4.58,North,Uttar Pradesh,UPI
+ORD-100500,2024-01-07,C1265,Diya C. Kulkarni,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,132.0,264.0,193.01,70.99,North,Haryana,Debit Card
+ORD-100501,2024-01-08,C1234,Manish T. Das,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,3,248.0,744.0,466.79,277.21,Central,Madhya Pradesh,UPI
+ORD-100502,2024-01-08,C1163,Manish Q. Reddy,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,6,56.0,336.0,267.28,68.72,West,Rajasthan,UPI
+ORD-100503,2024-01-08,C1279,Aarav W. Das,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,4,57.0,228.0,151.57,76.43,South,Kerala,Debit Card
+ORD-100504,2024-01-10,C1267,Zoya Q. Das,Female,P123,Green Tea (25 bags),Beverages,Tea & Coffee,3,164.0,492.0,327.13,164.87,East,Bihar,Debit Card
+ORD-100505,2024-01-10,C1221,Pooja G. Reddy,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,1,138.0,138.0,130.41,7.59,North,Haryana,Credit Card
+ORD-100506,2024-01-11,C1040,Priya N. Das,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,6,22.0,132.0,94.21,37.79,West,Rajasthan,UPI
+ORD-100508,2024-01-12,C1033,Siddharth Q. Iyer,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,3,49.0,147.0,144.05,2.95,East,Odisha,UPI
+ORD-100509,2024-01-13,C1149,Neha W. Joshi,Female,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,4,178.0,712.0,575.29,136.71,West,Gujarat,UPI
+ORD-100510,2024-01-13,C1218,Kavya L. Gupta,Female,P114,Whole Wheat Atta (10 kg),Staples & Grains,Rice & Flour,1,496.0,496.0,463.32,32.68,North,Uttar Pradesh,UPI
+ORD-100511,2024-01-13,C1131,Fatima A. Reddy,Female,P120,Energy Drink (250 ml),Beverages,Soft Drinks,2,127.0,254.0,174.14,79.86,West,Rajasthan,UPI
+ORD-100512,2024-01-14,C1158,Imran H. Verma,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,1,112.0,112.0,67.9,44.1,South,Tamil Nadu,Debit Card
+ORD-100513,2024-01-16,C1291,Neha C. Patel,Female,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,1,114.0,114.0,78.83,35.17,East,Bihar,UPI
+ORD-100514,2024-01-18,C1111,Harsh Q. Singh,Male,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,3,25.0,75.0,71.4,3.6,West,Maharashtra,Debit Card
+ORD-100515,2024-01-19,C1117,Vivaan G. Das,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,1,187.0,187.0,121.47,65.53,North,Haryana,Credit Card
+ORD-100516,2024-01-19,C1317,Arjun C. Sharma,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,3,73.0,219.0,168.41,50.59,North,Delhi,Cash
+ORD-100517,2024-01-20,C1077,Arjun M. Kulkarni,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,8,56.0,448.0,290.22,157.78,North,Punjab,Net Banking
+ORD-100518,2024-01-20,C1229,Nandini K. Mehta,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,49.0,98.0,95.76,2.24,North,Punjab,Credit Card
+ORD-100519,2024-01-21,C1086,Sneha X. Khan,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,6,41.0,246.0,229.4,16.6,South,Kerala,UPI
+ORD-100520,2024-01-22,C1073,Arjun K. Das,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,42.0,210.0,195.01,14.99,South,Kerala,Net Banking
+ORD-100521,2024-01-22,C1029,Zoya O. Chauhan,Female,P147,Face Wash (100 ml),Personal Care,Skin Care,1,201.0,201.0,135.48,65.52,West,Gujarat,Debit Card
+ORD-100522,2024-01-22,C1314,Harsh H. Banerjee,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,3,57.0,171.0,118.77,52.23,South,Telangana,Debit Card
+ORD-100523,2024-01-23,C1015,Diya U. Pillai,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,5,58.0,290.0,243.5,46.5,West,Maharashtra,Debit Card
+ORD-100524,2024-01-23,C1185,Aditya O. Banerjee,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,5,184.0,920.0,597.13,322.87,West,Maharashtra,Net Banking
+ORD-100525,2024-01-23,C1132,Siddharth H. Nair,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,6,49.0,294.0,284.91,9.09,North,Haryana,UPI
+ORD-100526,2024-01-24,C1068,Gaurav B. Verma,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,2,174.0,348.0,269.28,78.72,North,Punjab,Cash
+ORD-100527,2024-01-25,C1251,Nikhil I. Khan,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,4,179.0,716.0,522.2,193.8,East,West Bengal,Cash
+ORD-100528,2024-01-26,C1295,Priya E. Das,Female,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,2,26.0,52.0,49.53,2.47,North,Haryana,Debit Card
+ORD-100529,2024-01-27,C1238,Manish V. Verma,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,3,174.0,522.0,383.51,138.49,North,Uttar Pradesh,Credit Card
+ORD-100530,2024-01-27,C1163,Manish Q. Reddy,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,3,251.0,753.0,476.59,276.41,West,Rajasthan,Cash
+ORD-100531,2024-01-27,C1042,Rahul B. Singh,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,8,39.0,312.0,303.42,8.58,West,Maharashtra,Debit Card
+ORD-100532,2024-01-28,C1104,Aditi T. Mishra,Female,P133,Corn Flakes (475 g),Bakery & Breakfast,Cereals,3,217.0,651.0,448.53,202.47,South,Karnataka,Debit Card
+ORD-100533,2024-01-28,C1221,Pooja G. Reddy,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,5,59.0,295.0,229.5,65.5,North,Haryana,Debit Card
+ORD-100534,2024-01-29,C1315,Manish O. Kulkarni,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,50.0,100.0,95.79,4.21,South,Kerala,UPI
+ORD-100535,2024-01-30,C1192,Kabir L. Iyer,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,3,165.0,495.0,365.97,129.03,South,Kerala,Cash
+ORD-100536,2024-02-02,C1177,Siddharth K. Mishra,Male,P142,Garbage Bags (30 pcs),Household Care,Disposables,3,146.0,438.0,294.39,143.61,East,Odisha,Debit Card
+ORD-100537,2024-02-03,C1117,Vivaan G. Das,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,1,139.0,139.0,131.53,7.47,North,Haryana,Debit Card
+ORD-100538,2024-02-03,C1194,Aditi Z. Das,Female,P143,Shampoo (340 ml),Personal Care,Hair Care,1,322.0,322.0,204.91,117.09,Central,Madhya Pradesh,UPI
+ORD-100539,2024-02-03,C1220,Nandini Z. Joshi,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,5,182.0,910.0,549.25,360.75,Central,Madhya Pradesh,UPI
+ORD-100540,2024-02-03,C1033,Siddharth Q. Iyer,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,280.0,280.0,248.12,31.88,East,Odisha,UPI
+ORD-100541,2024-02-04,C1010,Meera L. Iyer,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,8,69.0,552.0,507.64,44.36,West,Rajasthan,Credit Card
+ORD-100542,2024-02-04,C1051,Rahul M. Nair,Male,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,1,235.0,235.0,173.71,61.29,North,Delhi,UPI
+ORD-100543,2024-02-04,C1038,Arjun Z. Verma,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,3,109.0,327.0,242.63,84.37,Central,Chhattisgarh,Debit Card
+ORD-100544,2024-02-04,C1027,Ananya A. Pillai,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,1,184.0,184.0,121.02,62.98,East,Odisha,Cash
+ORD-100545,2024-02-06,C1312,Meera T. Patel,Female,P147,Face Wash (100 ml),Personal Care,Skin Care,2,203.0,406.0,240.9,165.1,South,Kerala,Debit Card
+ORD-100546,2024-02-06,C1274,Karan N. Joshi,Male,P145,Toothpaste (200 g),Personal Care,Oral Care,2,120.0,240.0,175.07,64.93,West,Maharashtra,UPI
+ORD-100547,2024-02-06,C1263,Aarav O. Nair,Male,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,4,232.0,928.0,613.02,314.98,Central,Madhya Pradesh,UPI
+ORD-100548,2024-02-07,C1133,Isha O. Mishra,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,2,649.0,1298.0,1158.12,139.88,West,Rajasthan,UPI
+ORD-100549,2024-02-07,C1104,Aditi T. Mishra,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,3,71.0,213.0,188.13,24.87,South,Karnataka,Credit Card
+ORD-100550,2024-02-07,C1117,Vivaan G. Das,Male,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,133.0,266.0,193.19,72.81,North,Haryana,Credit Card
+ORD-100551,2024-02-07,C1127,Rohan Y. Pillai,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,3,40.0,120.0,114.56,5.44,North,Uttar Pradesh,UPI
+ORD-100552,2024-02-08,C1278,Sneha P. Chauhan,Female,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,1,176.0,176.0,130.02,45.98,South,Telangana,UPI
+ORD-100553,2024-02-08,C1053,Gaurav A. Das,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,2,148.0,296.0,218.06,77.94,South,Tamil Nadu,Cash
+ORD-100554,2024-02-09,C1117,Vivaan G. Das,Male,P147,Face Wash (100 ml),Personal Care,Skin Care,1,199.0,199.0,128.59,70.41,North,Haryana,Debit Card
+ORD-100555,2024-02-09,C1153,Aarav Y. Chauhan,Male,P119,Cola (2 L),Beverages,Soft Drinks,5,99.0,495.0,340.89,154.11,West,Maharashtra,UPI
+ORD-100556,2024-02-09,C1279,Aarav W. Das,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,4,58.0,232.0,178.59,53.41,South,Kerala,UPI
+ORD-100557,2024-02-10,C1176,Zoya D. Sharma,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,8,53.0,424.0,290.89,133.11,North,Punjab,Debit Card
+ORD-100558,2024-02-10,C1216,Kabir X. Gupta,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,3,179.0,537.0,394.24,142.76,North,Uttar Pradesh,Cash
+ORD-100559,2024-02-11,C1041,Shruti U. Reddy,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,4,41.0,164.0,153.32,10.68,West,Rajasthan,UPI
+ORD-100560,2024-02-11,C1138,Aditi X. Verma,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,2,327.0,654.0,421.03,232.97,Central,Chhattisgarh,UPI
+ORD-100561,2024-02-13,C1047,Manish K. Mehta,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,3,178.0,534.0,417.58,116.42,South,Telangana,UPI
+ORD-100562,2024-02-14,C1296,Riya L. Sharma,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,6,57.0,342.0,265.51,76.49,North,Delhi,UPI
+ORD-100563,2024-02-14,C1081,Ananya O. Banerjee,Female,P115,Toor Dal (1 kg),Staples & Grains,Pulses,3,172.0,516.0,454.55,61.45,East,Bihar,UPI
+ORD-100564,2024-02-15,C1279,Aarav W. Das,Male,P123,Green Tea (25 bags),Beverages,Tea & Coffee,3,165.0,495.0,320.39,174.61,South,Kerala,Cash
+ORD-100565,2024-02-15,C1133,Isha O. Mishra,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,5,23.0,115.0,82.33,32.67,West,Rajasthan,UPI
+ORD-100566,2024-02-16,C1252,Shruti P. Kulkarni,Female,P147,Face Wash (100 ml),Personal Care,Skin Care,3,198.0,594.0,402.91,191.09,West,Maharashtra,Debit Card
+ORD-100567,2024-02-17,C1102,Ananya F. Pillai,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,1,148.0,148.0,106.59,41.41,South,Telangana,Debit Card
+ORD-100568,2024-02-17,C1221,Pooja G. Reddy,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,1,43.0,43.0,40.12,2.88,North,Haryana,UPI
+ORD-100569,2024-02-19,C1070,Pooja P. Nair,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,3,268.0,804.0,643.06,160.94,West,Rajasthan,UPI
+ORD-100570,2024-02-19,C1127,Rohan Y. Pillai,Male,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,3,24.0,72.0,69.78,2.22,North,Uttar Pradesh,Credit Card
+ORD-100571,2024-02-19,C1293,Rahul Q. Gupta,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,5,58.0,290.0,198.1,91.9,North,Haryana,Cash
+ORD-100572,2024-02-20,C1171,Nikhil U. Khan,Male,P143,Shampoo (340 ml),Personal Care,Hair Care,2,325.0,650.0,415.89,234.11,North,Haryana,Debit Card
+ORD-100573,2024-02-21,C1312,Meera T. Patel,Female,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,5,96.0,480.0,394.61,85.39,South,Kerala,UPI
+ORD-100574,2024-02-23,C1025,Ankit M. Chauhan,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,1,147.0,147.0,120.48,26.52,West,Maharashtra,Debit Card
+ORD-100575,2024-02-23,C1003,Siddharth O. Chauhan,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,49.0,98.0,94.88,3.12,South,Telangana,UPI
+ORD-100576,2024-02-23,C1301,Isha U. Pillai,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,188.0,564.0,353.98,210.02,North,Punjab,UPI
+ORD-100577,2024-02-25,C1022,Sneha R. Kulkarni,Female,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,3,173.0,519.0,423.22,95.78,South,Karnataka,UPI
+ORD-100578,2024-02-25,C1292,Zoya J. Joshi,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,2,90.0,180.0,166.54,13.46,South,Kerala,Cash
+ORD-100579,2024-02-25,C1213,Imran C. Verma,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,3,249.0,747.0,506.61,240.39,South,Tamil Nadu,Credit Card
+ORD-100580,2024-02-26,C1106,Manish H. Sharma,Male,P120,Energy Drink (250 ml),Beverages,Soft Drinks,3,130.0,390.0,244.75,145.25,South,Karnataka,Cash
+ORD-100581,2024-02-28,C1100,Manish R. Banerjee,Male,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,5,25.0,125.0,118.62,6.38,North,Delhi,UPI
+ORD-100582,2024-02-28,C1222,Gaurav N. Banerjee,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,3,659.0,1977.0,1797.1,179.9,North,Uttar Pradesh,Cash
+ORD-100583,2024-02-28,C1229,Nandini K. Mehta,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,2,91.0,182.0,143.95,38.05,North,Punjab,Cash
+ORD-100584,2024-02-29,C1102,Ananya F. Pillai,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,42.0,210.0,203.15,6.85,South,Telangana,UPI
+ORD-100585,2024-02-29,C1028,Rohan H. Patel,Male,P120,Energy Drink (250 ml),Beverages,Soft Drinks,1,128.0,128.0,83.15,44.85,West,Gujarat,Net Banking
+ORD-100586,2024-02-29,C1102,Ananya F. Pillai,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,2,317.0,634.0,407.75,226.25,South,Telangana,UPI
+ORD-100587,2024-02-29,C1041,Shruti U. Reddy,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,1,23.0,23.0,16.9,6.1,West,Rajasthan,Cash
+ORD-100588,2024-03-01,C1050,Diya F. Kulkarni,Female,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,1,112.0,112.0,83.91,28.09,West,Maharashtra,Cash
+ORD-100589,2024-03-01,C1312,Meera T. Patel,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,3,136.0,408.0,376.75,31.25,South,Kerala,UPI
+ORD-100590,2024-03-02,C1014,Aditya N. Sharma,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,4,267.0,1068.0,798.71,269.29,North,Haryana,UPI
+ORD-100591,2024-03-03,C1080,Pooja H. Yadav,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,49.0,98.0,94.16,3.84,West,Gujarat,Credit Card
+ORD-100592,2024-03-03,C1010,Meera L. Iyer,Female,P148,Hand Wash (500 ml),Personal Care,Hand & Body,1,124.0,124.0,86.77,37.23,West,Rajasthan,UPI
+ORD-100593,2024-03-04,C1254,Ananya D. Pillai,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,2,88.0,176.0,159.35,16.65,West,Maharashtra,Debit Card
+ORD-100594,2024-03-06,C1203,Priya K. Banerjee,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,3,57.0,171.0,142.61,28.39,North,Haryana,Debit Card
+ORD-100595,2024-03-06,C1062,Manish L. Sharma,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,5,22.0,110.0,77.04,32.96,South,Telangana,UPI
+ORD-100596,2024-03-06,C1022,Sneha R. Kulkarni,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,631.0,631.0,591.79,39.21,South,Karnataka,Unknown
+ORD-100597,2024-03-07,C1144,Ananya N. Chauhan,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,4,139.0,556.0,398.77,157.23,West,Rajasthan,Debit Card
+ORD-100598,2024-03-07,C1260,Shruti T. Verma,Female,P121,Orange Juice (1 L),Beverages,Juices,5,125.0,625.0,456.08,168.92,North,Punjab,UPI
+ORD-100599,2024-03-07,C1087,Arjun E. Mishra,Male,P131,Sandwich Bread (400 g),Bakery & Breakfast,Bread & Bakery,3,46.0,138.0,122.43,15.57,West,Maharashtra,Debit Card
+ORD-100600,2024-03-08,C1101,Kavya Y. Reddy,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,2,272.0,544.0,421.3,122.7,West,Rajasthan,UPI
+ORD-100601,2024-03-09,C1177,Siddharth K. Mishra,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,2,181.0,362.0,261.6,100.4,East,Odisha,Net Banking
+ORD-100602,2024-03-09,C1051,Rahul M. Nair,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,7,58.0,406.0,284.29,121.71,North,Delhi,Credit Card
+ORD-100603,2024-03-09,C1293,Rahul Q. Gupta,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,4,90.0,360.0,331.63,28.37,North,Haryana,Credit Card
+ORD-100604,2024-03-10,C1131,Fatima A. Reddy,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,2,144.0,288.0,274.74,13.26,West,Rajasthan,Credit Card
+ORD-100605,2024-03-10,C1048,Meera R. Nair,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,7,53.0,371.0,251.05,119.95,North,Punjab,UPI
+ORD-100606,2024-03-11,C1009,Neha E. Mishra,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,4,137.0,548.0,519.61,28.39,South,Karnataka,Net Banking
+ORD-100607,2024-03-11,C1265,Diya C. Kulkarni,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,41.0,82.0,75.61,6.39,North,Haryana,UPI
+ORD-100608,2024-03-13,C1266,Imran J. Khan,Male,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,1,233.0,233.0,158.29,74.71,North,Delhi,UPI
+ORD-100609,2024-03-13,C1022,Sneha R. Kulkarni,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,1,261.0,261.0,175.85,85.15,South,Karnataka,Credit Card
+ORD-100610,2024-03-14,C1075,Karan Y. Mishra,Male,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,2,227.0,454.0,331.96,122.04,East,Odisha,Credit Card
+ORD-100611,2024-03-15,C1027,Ananya A. Pillai,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,41.0,82.0,77.81,4.19,East,Odisha,Net Banking
+ORD-100612,2024-03-15,C1263,Aarav O. Nair,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,2,657.0,1314.0,1207.82,106.18,Central,Madhya Pradesh,Net Banking
+ORD-100613,2024-03-15,C1053,Gaurav A. Das,Male,P142,Garbage Bags (30 pcs),Household Care,Disposables,1,146.0,146.0,100.85,45.15,South,Tamil Nadu,Credit Card
+ORD-100614,2024-03-16,C1285,Manish M. Verma,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,4,57.0,228.0,154.41,73.59,North,Uttar Pradesh,UPI
+ORD-100615,2024-03-16,C1131,Fatima A. Reddy,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,332.0,996.0,655.31,340.69,West,Rajasthan,UPI
+ORD-100616,2024-03-16,C1296,Riya L. Sharma,Female,P121,Orange Juice (1 L),Beverages,Juices,5,125.0,625.0,450.76,174.24,North,Delhi,Cash
+ORD-100617,2024-03-17,C1214,Varun J. Khan,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,5,100.0,500.0,387.63,112.37,West,Gujarat,Credit Card
+ORD-100618,2024-03-17,C1237,Shruti O. Joshi,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,5,137.0,685.0,638.69,46.31,South,Tamil Nadu,Cash
+ORD-100619,2024-03-18,C1156,Priya T. Verma,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,1,52.0,52.0,33.43,18.57,East,Bihar,UPI
+ORD-100620,2024-03-20,C1009,Neha E. Mishra,Female,P123,Green Tea (25 bags),Beverages,Tea & Coffee,4,166.0,664.0,438.89,225.11,South,Karnataka,Net Banking
+ORD-100621,2024-03-21,C1020,Harsh D. Yadav,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,2,186.0,372.0,230.52,141.48,South,Telangana,UPI
+ORD-100622,2024-03-22,C1040,Priya N. Das,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,183.0,549.0,308.46,240.54,West,Rajasthan,Credit Card
+ORD-100623,2024-03-24,C1092,Ananya N. Reddy,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,293.0,293.0,255.87,37.13,West,Rajasthan,Debit Card
+ORD-100624,2024-03-26,C1184,Rohan H. Das,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,2,73.0,146.0,116.72,29.28,West,Maharashtra,UPI
+ORD-100625,2024-03-26,C1124,Vivaan D. Pillai,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,5,46.0,230.0,198.28,31.72,West,Rajasthan,Cash
+ORD-100626,2024-03-26,C1285,Manish M. Verma,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,3,97.0,291.0,233.05,57.95,North,Uttar Pradesh,Debit Card
+ORD-100627,2024-03-27,C1029,Zoya O. Chauhan,Female,P145,Toothpaste (200 g),Personal Care,Oral Care,4,120.0,480.0,341.51,138.49,West,Gujarat,UPI
+ORD-100628,2024-03-27,C1222,Gaurav N. Banerjee,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,2,23.0,46.0,32.75,13.25,North,Uttar Pradesh,Cash
+ORD-100629,2024-03-27,C1040,Priya N. Das,Female,P115,Toor Dal (1 kg),Staples & Grains,Pulses,4,168.0,672.0,617.59,54.41,West,Rajasthan,Debit Card
+ORD-100630,2024-03-28,C1043,Siddharth I. Khan,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,3,48.0,144.0,121.12,22.88,Central,Chhattisgarh,UPI
+ORD-100631,2024-03-30,C1131,Fatima A. Reddy,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,2,137.0,274.0,255.38,18.62,West,Rajasthan,Cash
+ORD-100633,2024-04-01,C1086,Sneha X. Khan,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,1,50.0,50.0,47.55,2.45,South,Kerala,UPI
+ORD-100634,2024-04-04,C1206,Neha F. Pillai,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,1,134.0,134.0,99.95,34.05,South,Telangana,Debit Card
+ORD-100635,2024-04-04,C1117,Vivaan G. Das,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,4,51.0,204.0,199.72,4.28,North,Haryana,Debit Card
+ORD-100636,2024-04-04,C1171,Nikhil U. Khan,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,5,89.0,445.0,402.84,42.16,North,Haryana,Credit Card
+ORD-100637,2024-04-05,C1178,Priya R. Verma,Female,P145,Toothpaste (200 g),Personal Care,Oral Care,3,123.0,369.0,257.31,111.69,South,Tamil Nadu,UPI
+ORD-100638,2024-04-05,C1229,Nandini K. Mehta,Female,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,5,46.0,230.0,194.2,35.8,North,Punjab,UPI
+ORD-100639,2024-04-07,C1149,Neha W. Joshi,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,7,52.0,364.0,243.76,120.24,West,Gujarat,Cash
+ORD-100640,2024-04-08,C1044,Vivaan P. Yadav,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,5,39.0,195.0,188.67,6.33,North,Uttar Pradesh,UPI
+ORD-100641,2024-04-09,C1221,Pooja G. Reddy,Female,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,1,168.0,168.0,113.04,54.96,North,Haryana,Credit Card
+ORD-100642,2024-04-09,C1293,Rahul Q. Gupta,Male,P115,Toor Dal (1 kg),Staples & Grains,Pulses,4,169.0,676.0,598.92,77.08,North,Haryana,UPI
+ORD-100643,2024-04-10,C1229,Nandini K. Mehta,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,6,57.0,342.0,229.95,112.05,North,Punjab,Cash
+ORD-100644,2024-04-10,C1013,Nandini G. Joshi,Female,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,2,46.0,92.0,77.81,14.19,West,Rajasthan,UPI
+ORD-100645,2024-04-13,C1285,Manish M. Verma,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,5,112.0,560.0,367.67,192.33,North,Uttar Pradesh,UPI
+ORD-100646,2024-04-13,C1222,Gaurav N. Banerjee,Male,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,1,199.0,199.0,135.74,63.26,North,Uttar Pradesh,Net Banking
+ORD-100647,2024-04-13,C1166,Neha L. Mishra,Female,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,2,109.0,218.0,169.82,48.18,West,Rajasthan,Cash
+ORD-100648,2024-04-14,C1063,Isha S. Kulkarni,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,4,57.0,228.0,191.45,36.55,South,Kerala,Cash
+ORD-100649,2024-04-14,C1055,Manish O. Das,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,3,41.0,123.0,115.6,7.4,West,Maharashtra,Cash
+ORD-100650,2024-04-15,C1243,Isha E. Verma,Female,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,3,99.0,297.0,227.46,69.54,South,Karnataka,Cash
+ORD-100651,2024-04-15,C1233,Harsh M. Mishra,Male,P131,Sandwich Bread (400 g),Bakery & Breakfast,Bread & Bakery,2,47.0,94.0,78.34,15.66,South,Telangana,UPI
+ORD-100652,2024-04-16,C1066,Neha N. Sharma,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,1,92.0,92.0,74.39,17.61,South,Telangana,UPI
+ORD-100653,2024-04-17,C1112,Imran X. Sharma,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,6,42.0,252.0,242.24,9.76,South,Telangana,Debit Card
+ORD-100654,2024-04-17,C1078,Meera T. Das,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,1,142.0,142.0,110.19,31.81,South,Telangana,Cash
+ORD-100655,2024-04-17,C1012,Priya Z. Reddy,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,3,70.0,210.0,184.77,25.23,North,Haryana,Net Banking
+ORD-100656,2024-04-18,C1108,Gaurav V. Verma,Male,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,1,169.0,169.0,123.91,45.09,Central,Chhattisgarh,Credit Card
+ORD-100657,2024-04-20,C1022,Sneha R. Kulkarni,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,4,138.0,552.0,517.23,34.77,South,Karnataka,Debit Card
+ORD-100658,2024-04-20,C1279,Aarav W. Das,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,8,52.0,416.0,288.82,127.18,South,Kerala,Cash
+ORD-100659,2024-04-20,C1169,Nandini G. Mehta,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,2,271.0,542.0,443.59,98.41,North,Haryana,Debit Card
+ORD-100660,2024-04-21,C1025,Ankit M. Chauhan,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,3,23.0,69.0,50.96,18.04,West,Maharashtra,Credit Card
+ORD-100661,2024-04-21,C1312,Meera T. Patel,Female,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,4,25.0,100.0,96.94,3.06,South,Kerala,UPI
+ORD-100662,2024-04-22,C1230,Siddharth R. Joshi,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,1,146.0,146.0,107.72,38.28,East,Bihar,Net Banking
+ORD-100663,2024-04-22,C1181,Pooja M. Yadav,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,51.0,102.0,97.56,4.44,North,Delhi,UPI
+ORD-100664,2024-04-22,C1108,Gaurav V. Verma,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,1,96.0,96.0,78.1,17.9,Central,Chhattisgarh,Cash
+ORD-100665,2024-04-23,C1008,Vivaan X. Khan,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,5,192.0,960.0,572.65,387.35,West,Gujarat,UPI
+ORD-100666,2024-04-23,C1027,Ananya A. Pillai,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,4,139.0,556.0,533.0,23.0,East,Odisha,UPI
+ORD-100667,2024-04-23,C1051,Rahul M. Nair,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,4,98.0,392.0,315.97,76.03,North,Delhi,Credit Card
+ORD-100668,2024-04-24,C1026,Rahul T. Verma,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,315.0,945.0,584.73,360.27,South,Karnataka,Credit Card
+ORD-100669,2024-04-25,C1310,Harsh F. Mishra,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,2,58.0,116.0,74.75,41.25,South,Karnataka,Credit Card
+ORD-100670,2024-04-27,C1319,Siddharth Q. Patel,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,5,89.0,445.0,414.39,30.61,West,Gujarat,Credit Card
+ORD-100671,2024-04-27,C1037,Arjun S. Chauhan,Male,P145,Toothpaste (200 g),Personal Care,Oral Care,2,124.0,248.0,179.44,68.56,South,Telangana,Debit Card
+ORD-100672,2024-04-27,C1272,Nikhil Z. Das,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,3,642.0,1926.0,1776.38,149.62,South,Kerala,Debit Card
+ORD-100673,2024-04-27,C1285,Manish M. Verma,Male,P148,Hand Wash (500 ml),Personal Care,Hand & Body,4,124.0,496.0,374.28,121.72,North,Uttar Pradesh,Cash
+ORD-100674,2024-04-29,C1310,Harsh F. Mishra,Male,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,3,64.0,192.0,155.05,36.95,South,Karnataka,Debit Card
+ORD-100675,2024-05-02,C1091,Rohan G. Mehta,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,1,173.0,173.0,138.12,34.88,West,Gujarat,Debit Card
+ORD-100676,2024-05-03,C1156,Priya T. Verma,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,138.0,276.0,201.66,74.34,East,Bihar,Net Banking
+ORD-100677,2024-05-04,C1178,Priya R. Verma,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,58.0,58.0,44.96,13.04,South,Tamil Nadu,UPI
+ORD-100678,2024-05-05,C1124,Vivaan D. Pillai,Male,P119,Cola (2 L),Beverages,Soft Drinks,2,99.0,198.0,144.35,53.65,West,Rajasthan,UPI
+ORD-100679,2024-05-05,C1107,Nikhil O. Khan,Male,P119,Cola (2 L),Beverages,Soft Drinks,6,98.0,588.0,414.5,173.5,West,Rajasthan,UPI
+ORD-100680,2024-05-06,C1131,Fatima A. Reddy,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,4,134.0,536.0,375.73,160.27,West,Rajasthan,UPI
+ORD-100681,2024-05-06,C1312,Meera T. Patel,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,3,274.0,822.0,667.61,154.39,South,Kerala,Debit Card
+ORD-100682,2024-05-07,C1161,Siddharth C. Yadav,Male,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,8,70.0,560.0,499.11,60.89,North,Punjab,UPI
+ORD-100683,2024-05-07,C1254,Ananya D. Pillai,Female,P145,Toothpaste (200 g),Personal Care,Oral Care,5,119.0,595.0,397.16,197.84,West,Maharashtra,UPI
+ORD-100684,2024-05-07,C1218,Kavya L. Gupta,Female,P142,Garbage Bags (30 pcs),Household Care,Disposables,2,143.0,286.0,206.41,79.59,North,Uttar Pradesh,Credit Card
+ORD-100685,2024-05-08,C1070,Pooja P. Nair,Female,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,4,25.0,100.0,96.11,3.89,West,Rajasthan,Debit Card
+ORD-100686,2024-05-08,C1196,Nikhil N. Reddy,Male,P148,Hand Wash (500 ml),Personal Care,Hand & Body,1,122.0,122.0,88.18,33.82,Central,Chhattisgarh,Net Banking
+ORD-100687,2024-05-08,C1238,Manish V. Verma,Male,P119,Cola (2 L),Beverages,Soft Drinks,4,99.0,396.0,281.63,114.37,North,Uttar Pradesh,Unknown
+ORD-100688,2024-05-10,C1102,Ananya F. Pillai,Female,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,1,158.0,158.0,115.22,42.78,South,Telangana,UPI
+ORD-100689,2024-05-10,C1303,Shruti I. Khan,Female,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,1,239.0,239.0,155.12,83.88,East,Bihar,UPI
+ORD-100690,2024-05-12,C1042,Rahul B. Singh,Male,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,5,64.0,320.0,249.15,70.85,West,Maharashtra,Debit Card
+ORD-100691,2024-05-12,C1042,Rahul B. Singh,Male,P123,Green Tea (25 bags),Beverages,Tea & Coffee,3,169.0,507.0,355.12,151.88,West,Maharashtra,UPI
+ORD-100692,2024-05-12,C1038,Arjun Z. Verma,Male,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,1,193.0,193.0,137.29,55.71,Central,Chhattisgarh,Cash
+ORD-100693,2024-05-12,C1312,Meera T. Patel,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,3,148.0,444.0,328.56,115.44,South,Kerala,Debit Card
+ORD-100694,2024-05-12,C1188,Riya J. Khan,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,6,42.0,252.0,234.78,17.22,West,Rajasthan,Debit Card
+ORD-100695,2024-05-12,C1253,Harsh W. Das,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,1,99.0,99.0,79.79,19.21,West,Rajasthan,Cash
+ORD-100696,2024-05-13,C1220,Nandini Z. Joshi,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,2,50.0,100.0,95.99,4.01,Central,Madhya Pradesh,Credit Card
+ORD-100697,2024-05-13,C1171,Nikhil U. Khan,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,42.0,210.0,202.16,7.84,North,Haryana,Cash
+ORD-100698,2024-05-14,C1084,Aditi J. Joshi,Female,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,2,110.0,220.0,168.48,51.52,North,Punjab,Net Banking
+ORD-100699,2024-05-15,C1169,Nandini G. Mehta,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,328.0,328.0,229.18,98.82,North,Haryana,UPI
+ORD-100700,2024-05-15,C1152,Karan R. Yadav,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,2,291.0,582.0,513.4,68.6,South,Karnataka,Cash
+ORD-100701,2024-05-15,C1226,Rohan P. Joshi,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,2,251.0,502.0,323.13,178.87,South,Telangana,UPI
+ORD-100702,2024-05-16,C1051,Rahul M. Nair,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,4,163.0,652.0,459.8,192.2,North,Delhi,Debit Card
+ORD-100703,2024-05-17,C1196,Nikhil N. Reddy,Male,P119,Cola (2 L),Beverages,Soft Drinks,4,99.0,396.0,279.81,116.19,Central,Chhattisgarh,UPI
+ORD-100704,2024-05-17,C1074,Pooja R. Mishra,Female,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,1,159.0,159.0,112.23,46.77,South,Kerala,UPI
+ORD-100705,2024-05-18,C1169,Nandini G. Mehta,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,3,87.0,261.0,241.9,19.1,North,Haryana,Debit Card
+ORD-100706,2024-05-18,C1313,Aarav A. Mehta,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,3,239.0,717.0,472.97,244.03,West,Gujarat,UPI
+ORD-100707,2024-05-19,C1131,Fatima A. Reddy,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,3,247.0,741.0,508.45,232.55,West,Rajasthan,Debit Card
+ORD-100708,2024-05-20,C1131,Fatima A. Reddy,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,3,259.0,777.0,539.02,237.98,West,Rajasthan,UPI
+ORD-100709,2024-05-22,C1199,Aditya I. Nair,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,4,95.0,380.0,285.58,94.42,West,Rajasthan,Unknown
+ORD-100710,2024-05-23,C1116,Neha Z. Verma,Female,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,5,116.0,580.0,370.23,209.77,North,Haryana,Debit Card
+ORD-100711,2024-05-24,C1285,Manish M. Verma,Male,P131,Sandwich Bread (400 g),Bakery & Breakfast,Bread & Bakery,6,48.0,288.0,258.87,29.13,North,Uttar Pradesh,Net Banking
+ORD-100712,2024-05-24,C1252,Shruti P. Kulkarni,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,40.0,80.0,76.86,3.14,West,Maharashtra,Debit Card
+ORD-100713,2024-05-25,C1280,Harsh D. Yadav,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,324.0,324.0,212.68,111.32,West,Gujarat,Credit Card
+ORD-100714,2024-05-25,C1047,Manish K. Mehta,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,2,23.0,46.0,36.3,9.7,South,Telangana,UPI
+ORD-100715,2024-05-26,C1221,Pooja G. Reddy,Female,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,3,111.0,333.0,234.4,98.6,North,Haryana,Net Banking
+ORD-100716,2024-05-27,C1102,Ananya F. Pillai,Female,P142,Garbage Bags (30 pcs),Household Care,Disposables,1,144.0,144.0,97.41,46.59,South,Telangana,UPI
+ORD-100717,2024-05-28,C1212,Pooja V. Mishra,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,1,147.0,147.0,111.49,35.51,East,Odisha,Debit Card
+ORD-100718,2024-05-28,C1033,Siddharth Q. Iyer,Male,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,4,64.0,256.0,193.9,62.1,East,Odisha,Debit Card
+ORD-100719,2024-05-29,C1112,Imran X. Sharma,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,7,73.0,511.0,371.41,139.59,South,Telangana,Credit Card
+ORD-100720,2024-05-29,C1245,Fatima S. Reddy,Female,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,2,46.0,92.0,79.76,12.24,West,Gujarat,Credit Card
+ORD-100721,2024-05-31,C1320,Fatima X. Mishra,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,3,273.0,819.0,664.41,154.59,South,Kerala,UPI
+ORD-100722,2024-05-31,C1056,Riya V. Patel,Female,P148,Hand Wash (500 ml),Personal Care,Hand & Body,4,123.0,492.0,345.98,146.02,North,Haryana,UPI
+ORD-100723,2024-06-01,C1218,Kavya L. Gupta,Female,P115,Toor Dal (1 kg),Staples & Grains,Pulses,1,168.0,168.0,151.74,16.26,North,Uttar Pradesh,Cash
+ORD-100724,2024-06-02,C1016,Isha B. Sharma,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,3,41.0,123.0,115.96,7.04,South,Kerala,Cash
+ORD-100725,2024-06-04,C1168,Vivaan Z. Joshi,Male,P148,Hand Wash (500 ml),Personal Care,Hand & Body,2,127.0,254.0,192.16,61.84,South,Telangana,Debit Card
+ORD-100726,2024-06-04,C1221,Pooja G. Reddy,Female,P133,Corn Flakes (475 g),Bakery & Breakfast,Cereals,2,207.0,414.0,296.48,117.52,North,Haryana,Credit Card
+ORD-100727,2024-06-04,C1181,Pooja M. Yadav,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,3,57.0,171.0,117.6,53.4,North,Delhi,UPI
+ORD-100728,2024-06-04,C1281,Vivaan K. Reddy,Male,P131,Sandwich Bread (400 g),Bakery & Breakfast,Bread & Bakery,6,47.0,282.0,233.39,48.61,South,Kerala,Net Banking
+ORD-100729,2024-06-06,C1033,Siddharth Q. Iyer,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,3,23.0,69.0,55.18,13.82,East,Odisha,Cash
+ORD-100730,2024-06-06,C1235,Aditya A. Singh,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,186.0,558.0,334.94,223.06,North,Haryana,Cash
+ORD-100731,2024-06-07,C1293,Rahul Q. Gupta,Male,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,9,69.0,621.0,551.53,69.47,North,Haryana,UPI
+ORD-100732,2024-06-08,C1197,Priya U. Das,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,41.0,82.0,78.65,3.35,South,Kerala,Debit Card
+ORD-100733,2024-06-09,C1071,Varun W. Khan,Male,P121,Orange Juice (1 L),Beverages,Juices,3,127.0,381.0,285.43,95.57,West,Maharashtra,Cash
+ORD-100734,2024-06-09,C1057,Neha C. Banerjee,Female,P117,Iodised Salt (1 kg),Staples & Grains,Sugar & Salt,5,25.0,125.0,118.35,6.65,South,Telangana,UPI
+ORD-100735,2024-06-09,C1026,Rahul T. Verma,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,6,57.0,342.0,276.56,65.44,South,Karnataka,Debit Card
+ORD-100736,2024-06-11,C1189,Imran Q. Mehta,Male,P115,Toor Dal (1 kg),Staples & Grains,Pulses,4,167.0,668.0,602.24,65.76,West,Maharashtra,Credit Card
+ORD-100737,2024-06-13,C1146,Varun B. Mishra,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,5,71.0,355.0,261.32,93.68,East,Odisha,Debit Card
+ORD-100738,2024-06-13,C1149,Neha W. Joshi,Female,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,3,170.0,510.0,368.57,141.43,West,Gujarat,UPI
+ORD-100739,2024-06-13,C1037,Arjun S. Chauhan,Male,P120,Energy Drink (250 ml),Beverages,Soft Drinks,1,131.0,131.0,82.19,48.81,South,Telangana,Cash
+ORD-100740,2024-06-15,C1178,Priya R. Verma,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,3,41.0,123.0,118.84,4.16,South,Tamil Nadu,UPI
+ORD-100741,2024-06-16,C1091,Rohan G. Mehta,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,5,112.0,560.0,338.13,221.87,West,Gujarat,Credit Card
+ORD-100742,2024-06-18,C1111,Harsh Q. Singh,Male,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,10,70.0,700.0,635.79,64.21,West,Maharashtra,Net Banking
+ORD-100743,2024-06-19,C1149,Neha W. Joshi,Female,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,2,118.0,236.0,145.4,90.6,West,Gujarat,Net Banking
+ORD-100744,2024-06-20,C1253,Harsh W. Das,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,1,56.0,56.0,38.8,17.2,West,Rajasthan,Debit Card
+ORD-100745,2024-06-21,C1028,Rohan H. Patel,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,4,58.0,232.0,162.82,69.18,West,Gujarat,Net Banking
+ORD-100746,2024-06-22,C1292,Zoya J. Joshi,Female,P119,Cola (2 L),Beverages,Soft Drinks,6,100.0,600.0,409.94,190.06,South,Kerala,Cash
+ORD-100747,2024-06-22,C1283,Priya Y. Reddy,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,5,51.0,255.0,244.28,10.72,South,Kerala,Debit Card
+ORD-100748,2024-06-22,C1039,Tanvi G. Mishra,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,324.0,324.0,225.67,98.33,East,West Bengal,UPI
+ORD-100749,2024-06-24,C1163,Manish Q. Reddy,Male,P133,Corn Flakes (475 g),Bakery & Breakfast,Cereals,2,210.0,420.0,299.79,120.21,West,Rajasthan,Cash
+ORD-100750,2024-06-24,C1292,Zoya J. Joshi,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,3,59.0,177.0,137.85,39.15,South,Kerala,Cash
+ORD-100751,2024-06-27,C1092,Ananya N. Reddy,Female,P115,Toor Dal (1 kg),Staples & Grains,Pulses,2,175.0,350.0,317.11,32.89,West,Rajasthan,UPI
+ORD-100752,2024-06-27,C1276,Ankit B. Joshi,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,4,113.0,452.0,283.02,168.98,South,Karnataka,Credit Card
+ORD-100753,2024-06-28,C1102,Ananya F. Pillai,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,327.0,327.0,217.6,109.4,South,Telangana,Cash
+ORD-100754,2024-06-29,C1265,Diya C. Kulkarni,Female,P121,Orange Juice (1 L),Beverages,Juices,5,122.0,610.0,454.29,155.71,North,Haryana,Credit Card
+ORD-100755,2024-07-01,C1084,Aditi J. Joshi,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,329.0,329.0,212.29,116.71,North,Punjab,Credit Card
+ORD-100756,2024-07-02,C1143,Fatima G. Pillai,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,4,41.0,164.0,157.73,6.27,West,Gujarat,Credit Card
+ORD-100757,2024-07-03,C1084,Aditi J. Joshi,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,42.0,210.0,195.62,14.38,North,Punjab,Debit Card
+ORD-100758,2024-07-05,C1084,Aditi J. Joshi,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,5,52.0,260.0,178.61,81.39,North,Punjab,UPI
+ORD-100759,2024-07-06,C1154,Fatima F. Patel,Female,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,1,38.0,38.0,36.78,1.22,North,Haryana,Debit Card
+ORD-100760,2024-07-06,C1314,Harsh H. Banerjee,Male,P123,Green Tea (25 bags),Beverages,Tea & Coffee,4,163.0,652.0,436.35,215.65,South,Telangana,Credit Card
+ORD-100761,2024-07-08,C1069,Karan I. Das,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,3,106.0,318.0,228.88,89.12,West,Maharashtra,UPI
+ORD-100762,2024-07-08,C1033,Siddharth Q. Iyer,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,1,98.0,98.0,76.96,21.04,East,Odisha,Cash
+ORD-100763,2024-07-09,C1009,Neha E. Mishra,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,3,648.0,1944.0,1803.64,140.36,South,Karnataka,Credit Card
+ORD-100764,2024-07-10,C1312,Meera T. Patel,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,6,23.0,138.0,102.57,35.43,South,Kerala,Debit Card
+ORD-100765,2024-07-10,C1311,Rahul M. Das,Male,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,6,50.0,300.0,290.83,9.17,South,Tamil Nadu,UPI
+ORD-100766,2024-07-11,C1129,Gaurav M. Singh,Male,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,3,137.0,411.0,293.04,117.96,South,Kerala,UPI
+ORD-100767,2024-07-11,C1235,Aditya A. Singh,Male,P115,Toor Dal (1 kg),Staples & Grains,Pulses,3,174.0,522.0,483.22,38.78,North,Haryana,Debit Card
+ORD-100768,2024-07-12,C1029,Zoya O. Chauhan,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,57.0,57.0,45.01,11.99,West,Gujarat,UPI
+ORD-100769,2024-07-12,C1234,Manish T. Das,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,3,252.0,756.0,504.1,251.9,Central,Madhya Pradesh,Net Banking
+ORD-100770,2024-07-12,C1104,Aditi T. Mishra,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,2,185.0,370.0,225.07,144.93,South,Karnataka,Net Banking
+ORD-100771,2024-07-12,C1166,Neha L. Mishra,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,58.0,58.0,45.73,12.27,West,Rajasthan,UPI
+ORD-100772,2024-07-13,C1172,Ananya B. Kulkarni,Female,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,3,202.0,606.0,418.95,187.05,North,Punjab,Cash
+ORD-100773,2024-07-16,C1078,Meera T. Das,Female,P120,Energy Drink (250 ml),Beverages,Soft Drinks,2,128.0,256.0,166.29,89.71,South,Telangana,Cash
+ORD-100774,2024-07-16,C1282,Harsh R. Mishra,Male,P142,Garbage Bags (30 pcs),Household Care,Disposables,1,142.0,142.0,97.48,44.52,South,Karnataka,Credit Card
+ORD-100775,2024-07-16,C1313,Aarav A. Mehta,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,2,117.0,234.0,153.88,80.12,West,Gujarat,Cash
+ORD-100776,2024-07-16,C1285,Manish M. Verma,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,1,251.0,251.0,173.65,77.35,North,Uttar Pradesh,Debit Card
+ORD-100777,2024-07-16,C1152,Karan R. Yadav,Male,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,3,192.0,576.0,416.3,159.7,South,Karnataka,UPI
+ORD-100778,2024-07-17,C1096,Kavya P. Mehta,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,4,144.0,576.0,434.11,141.89,South,Kerala,Debit Card
+ORD-100779,2024-07-17,C1115,Neha S. Patel,Female,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,3,63.0,189.0,140.55,48.45,East,West Bengal,Debit Card
+ORD-100780,2024-07-19,C1294,Kavya X. Chauhan,Female,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,3,101.0,303.0,239.67,63.33,South,Tamil Nadu,Credit Card
+ORD-100781,2024-07-19,C1131,Fatima A. Reddy,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,3,42.0,126.0,118.11,7.89,West,Rajasthan,Net Banking
+ORD-100782,2024-07-19,C1026,Rahul T. Verma,Male,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,3,201.0,603.0,470.3,132.7,South,Karnataka,Cash
+ORD-100783,2024-07-20,C1130,Aditya T. Pillai,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,1,254.0,254.0,168.19,85.81,South,Kerala,UPI
+ORD-100784,2024-07-20,C1263,Aarav O. Nair,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,1,145.0,145.0,107.84,37.16,Central,Madhya Pradesh,UPI
+ORD-100785,2024-07-20,C1291,Neha C. Patel,Female,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,1,95.0,95.0,75.1,19.9,East,Bihar,Unknown
+ORD-100786,2024-07-21,C1159,Imran O. Sharma,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,2,163.0,326.0,236.08,89.92,Central,Madhya Pradesh,UPI
+ORD-100787,2024-07-22,C1026,Rahul T. Verma,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,3,165.0,495.0,364.26,130.74,South,Karnataka,Cash
+ORD-100788,2024-07-23,C1011,Kavya S. Patel,Female,P148,Hand Wash (500 ml),Personal Care,Hand & Body,2,124.0,248.0,173.75,74.25,North,Uttar Pradesh,Net Banking
+ORD-100789,2024-07-26,C1082,Tanvi V. Patel,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,329.0,987.0,623.14,363.86,South,Telangana,Net Banking
+ORD-100790,2024-07-26,C1091,Rohan G. Mehta,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,4,39.0,156.0,150.69,5.31,West,Gujarat,Cash
+ORD-100791,2024-07-27,C1073,Arjun K. Das,Male,P115,Toor Dal (1 kg),Staples & Grains,Pulses,4,169.0,676.0,604.68,71.32,South,Kerala,UPI
+ORD-100792,2024-07-28,C1033,Siddharth Q. Iyer,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,1,56.0,56.0,38.56,17.44,East,Odisha,UPI
+ORD-100793,2024-07-29,C1131,Fatima A. Reddy,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,7,53.0,371.0,228.21,142.79,West,Rajasthan,UPI
+ORD-100794,2024-07-29,C1063,Isha S. Kulkarni,Female,P142,Garbage Bags (30 pcs),Household Care,Disposables,2,145.0,290.0,205.99,84.01,South,Kerala,Net Banking
+ORD-100795,2024-07-30,C1179,Ankit Y. Kulkarni,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,2,651.0,1302.0,1197.63,104.37,South,Telangana,UPI
+ORD-100796,2024-07-30,C1040,Priya N. Das,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,7,53.0,371.0,258.07,112.93,West,Rajasthan,Credit Card
+ORD-100797,2024-08-01,C1102,Ananya F. Pillai,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,1,146.0,146.0,109.47,36.53,South,Telangana,Unknown
+ORD-100798,2024-08-02,C1262,Shruti H. Kulkarni,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,1,150.0,150.0,120.02,29.98,North,Punjab,UPI
+ORD-100799,2024-08-02,C1171,Nikhil U. Khan,Male,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,1,169.0,169.0,112.68,56.32,North,Haryana,UPI
+ORD-100800,2024-08-03,C1022,Sneha R. Kulkarni,Female,P131,Sandwich Bread (400 g),Bakery & Breakfast,Bread & Bakery,6,48.0,288.0,238.17,49.83,South,Karnataka,Debit Card
+ORD-100801,2024-08-04,C1050,Diya F. Kulkarni,Female,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,2,98.0,196.0,159.96,36.04,West,Maharashtra,UPI
+ORD-100802,2024-08-04,C1023,Kavya Y. Sharma,Female,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,1,47.0,47.0,39.98,7.02,South,Telangana,UPI
+ORD-100803,2024-08-04,C1143,Fatima G. Pillai,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,1,41.0,41.0,38.57,2.43,West,Gujarat,Debit Card
+ORD-100804,2024-08-04,C1102,Ananya F. Pillai,Female,P119,Cola (2 L),Beverages,Soft Drinks,5,102.0,510.0,344.22,165.78,South,Telangana,Debit Card
+ORD-100805,2024-08-06,C1170,Ankit N. Pillai,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,289.0,289.0,246.22,42.78,North,Haryana,UPI
+ORD-100806,2024-08-06,C1294,Kavya X. Chauhan,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,5,191.0,955.0,618.47,336.53,South,Tamil Nadu,Cash
+ORD-100807,2024-08-08,C1212,Pooja V. Mishra,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,2,187.0,374.0,238.95,135.05,East,Odisha,UPI
+ORD-100808,2024-08-08,C1188,Riya J. Khan,Female,P115,Toor Dal (1 kg),Staples & Grains,Pulses,4,169.0,676.0,628.35,47.65,West,Rajasthan,Cash
+ORD-100809,2024-08-08,C1088,Aditi L. Nair,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,5,143.0,715.0,667.72,47.28,North,Delhi,Credit Card
+ORD-100810,2024-08-09,C1088,Aditi L. Nair,Female,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,6,73.0,438.0,340.62,97.38,North,Delhi,Debit Card
+ORD-100811,2024-08-10,C1235,Aditya A. Singh,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,8,72.0,576.0,429.6,146.4,North,Haryana,UPI
+ORD-100812,2024-08-11,C1246,Arjun Z. Khan,Male,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,3,224.0,672.0,485.0,187.0,West,Rajasthan,UPI
+ORD-100813,2024-08-11,C1102,Ananya F. Pillai,Female,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,3,176.0,528.0,372.14,155.86,South,Telangana,UPI
+ORD-100814,2024-08-11,C1234,Manish T. Das,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,1,162.0,162.0,124.16,37.84,Central,Madhya Pradesh,Debit Card
+ORD-100815,2024-08-11,C1054,Neha H. Banerjee,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,2,42.0,84.0,79.79,4.21,South,Telangana,UPI
+ORD-100816,2024-08-13,C1111,Harsh Q. Singh,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,43.0,215.0,202.52,12.48,West,Maharashtra,Debit Card
+ORD-100817,2024-08-13,C1160,Nandini V. Joshi,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,1,138.0,138.0,102.67,35.33,East,Bihar,Net Banking
+ORD-100818,2024-08-13,C1312,Meera T. Patel,Female,P147,Face Wash (100 ml),Personal Care,Skin Care,3,201.0,603.0,388.09,214.91,South,Kerala,Credit Card
+ORD-100819,2024-08-14,C1291,Neha C. Patel,Female,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,8,39.0,312.0,299.97,12.03,East,Bihar,Debit Card
+ORD-100820,2024-08-15,C1062,Manish L. Sharma,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,6,42.0,252.0,241.94,10.06,South,Telangana,Debit Card
+ORD-100821,2024-08-17,C1042,Rahul B. Singh,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,4,190.0,760.0,447.37,312.63,West,Maharashtra,UPI
+ORD-100822,2024-08-18,C1194,Aditi Z. Das,Female,P122,Packaged Water (12 x 1 L),Beverages,Water,2,174.0,348.0,251.6,96.4,Central,Madhya Pradesh,Credit Card
+ORD-100823,2024-08-19,C1297,Rohan S. Gupta,Male,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,1,203.0,203.0,146.51,56.49,West,Gujarat,UPI
+ORD-100824,2024-08-20,C1033,Siddharth Q. Iyer,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,2,165.0,330.0,233.52,96.48,East,Odisha,Debit Card
+ORD-100825,2024-08-20,C1166,Neha L. Mishra,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,2,183.0,366.0,221.39,144.61,West,Rajasthan,Net Banking
+ORD-100826,2024-08-21,C1224,Fatima B. Mishra,Female,P115,Toor Dal (1 kg),Staples & Grains,Pulses,3,170.0,510.0,466.24,43.76,South,Telangana,Credit Card
+ORD-100827,2024-08-21,C1162,Siddharth J. Iyer,Male,P123,Green Tea (25 bags),Beverages,Tea & Coffee,1,171.0,171.0,107.58,63.42,East,Odisha,Debit Card
+ORD-100828,2024-08-21,C1189,Imran Q. Mehta,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,1,96.0,96.0,77.11,18.89,West,Maharashtra,UPI
+ORD-100829,2024-08-21,C1131,Fatima A. Reddy,Female,P148,Hand Wash (500 ml),Personal Care,Hand & Body,1,121.0,121.0,84.07,36.93,West,Rajasthan,Debit Card
+ORD-100830,2024-08-25,C1184,Rohan H. Das,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,5,99.0,495.0,420.21,74.79,West,Maharashtra,Debit Card
+ORD-100831,2024-08-26,C1033,Siddharth Q. Iyer,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,1,112.0,112.0,80.63,31.37,East,Odisha,UPI
+ORD-100832,2024-08-28,C1288,Rahul H. Chauhan,Male,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,7,69.0,483.0,427.56,55.44,West,Maharashtra,Debit Card
+ORD-100833,2024-08-31,C1220,Nandini Z. Joshi,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,2,57.0,114.0,94.11,19.89,Central,Madhya Pradesh,Debit Card
+ORD-100834,2024-08-31,C1301,Isha U. Pillai,Female,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,2,170.0,340.0,231.36,108.64,North,Punjab,Credit Card
+ORD-100835,2024-08-31,C1204,Nikhil R. Pillai,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,2,137.0,274.0,261.32,12.68,North,Haryana,Cash
+ORD-100836,2024-08-31,C1014,Aditya N. Sharma,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,5,101.0,505.0,408.91,96.09,North,Haryana,Debit Card
+ORD-100837,2024-09-01,C1028,Rohan H. Patel,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,2,643.0,1286.0,1203.9,82.1,West,Gujarat,UPI
+ORD-100838,2024-09-01,C1113,Kabir E. Pillai,Male,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,2,200.0,400.0,298.33,101.67,East,Bihar,Credit Card
+ORD-100839,2024-09-02,C1086,Sneha X. Khan,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,4,268.0,1072.0,870.22,201.78,South,Kerala,UPI
+ORD-100840,2024-09-03,C1245,Fatima S. Reddy,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,3,257.0,771.0,510.95,260.05,West,Gujarat,UPI
+ORD-100841,2024-09-04,C1117,Vivaan G. Das,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,3,295.0,885.0,751.82,133.18,North,Haryana,UPI
+ORD-100842,2024-09-04,C1312,Meera T. Patel,Female,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,3,171.0,513.0,348.96,164.04,South,Kerala,UPI
+ORD-100843,2024-09-05,C1179,Ankit Y. Kulkarni,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,2,97.0,194.0,154.68,39.32,South,Telangana,Net Banking
+ORD-100844,2024-09-07,C1269,Aditya E. Reddy,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,186.0,558.0,329.24,228.76,North,Punjab,Credit Card
+ORD-100845,2024-09-07,C1033,Siddharth Q. Iyer,Male,P119,Cola (2 L),Beverages,Soft Drinks,2,98.0,196.0,142.37,53.63,East,Odisha,UPI
+ORD-100846,2024-09-08,C1262,Shruti H. Kulkarni,Female,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,2,160.0,320.0,229.5,90.5,North,Punjab,Debit Card
+ORD-100847,2024-09-09,C1102,Ananya F. Pillai,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,6,52.0,312.0,214.08,97.92,South,Telangana,UPI
+ORD-100848,2024-09-09,C1180,Harsh F. Mishra,Male,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,2,159.0,318.0,246.4,71.6,West,Gujarat,UPI
+ORD-100849,2024-09-10,C1167,Imran S. Nair,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,1,56.0,56.0,39.81,16.19,West,Rajasthan,Debit Card
+ORD-100850,2024-09-11,C1045,Isha W. Yadav,Female,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,1,108.0,108.0,78.16,29.84,South,Kerala,UPI
+ORD-100851,2024-09-11,C1166,Neha L. Mishra,Female,P123,Green Tea (25 bags),Beverages,Tea & Coffee,1,170.0,170.0,106.45,63.55,West,Rajasthan,UPI
+ORD-100852,2024-09-12,C1033,Siddharth Q. Iyer,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,2,46.0,92.0,79.52,12.48,East,Odisha,Credit Card
+ORD-100853,2024-09-12,C1033,Siddharth Q. Iyer,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,4,108.0,432.0,306.17,125.83,East,Odisha,Debit Card
+ORD-100854,2024-09-12,C1063,Isha S. Kulkarni,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,4,272.0,1088.0,834.26,253.74,South,Kerala,Debit Card
+ORD-100855,2024-09-12,C1188,Riya J. Khan,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,4,49.0,196.0,188.46,7.54,West,Rajasthan,UPI
+ORD-100856,2024-09-13,C1192,Kabir L. Iyer,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,1,58.0,58.0,37.5,20.5,South,Kerala,UPI
+ORD-100857,2024-09-13,C1046,Manish D. Chauhan,Unknown,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,4,86.0,344.0,322.67,21.33,East,Bihar,UPI
+ORD-100858,2024-09-15,C1273,Isha G. Chauhan,Female,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,3,48.0,144.0,120.17,23.83,South,Telangana,UPI
+ORD-100859,2024-09-15,C1262,Shruti H. Kulkarni,Female,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,4,160.0,640.0,472.83,167.17,North,Punjab,Credit Card
+ORD-100860,2024-09-15,C1244,Ankit L. Joshi,Male,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,133.0,266.0,201.07,64.93,South,Telangana,Credit Card
+ORD-100861,2024-09-18,C1067,Rahul U. Reddy,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,1,141.0,141.0,130.66,10.34,South,Kerala,Cash
+ORD-100862,2024-09-18,C1285,Manish M. Verma,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,3,251.0,753.0,540.46,212.54,North,Uttar Pradesh,UPI
+ORD-100863,2024-09-19,C1190,Aditya X. Singh,Male,P142,Garbage Bags (30 pcs),Household Care,Disposables,2,148.0,296.0,206.98,89.02,South,Karnataka,Debit Card
+ORD-100864,2024-09-20,C1312,Meera T. Patel,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,5,23.0,115.0,81.09,33.91,South,Kerala,Net Banking
+ORD-100865,2024-09-20,C1113,Kabir E. Pillai,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,285.0,285.0,245.05,39.95,East,Bihar,UPI
+ORD-100866,2024-09-20,C1183,Diya A. Mehta,Female,P119,Cola (2 L),Beverages,Soft Drinks,1,100.0,100.0,73.62,26.38,East,Bihar,UPI
+ORD-100867,2024-09-20,C1192,Kabir L. Iyer,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,2,59.0,118.0,92.42,25.58,South,Kerala,Credit Card
+ORD-100868,2024-09-21,C1251,Nikhil I. Khan,Male,P120,Energy Drink (250 ml),Beverages,Soft Drinks,3,132.0,396.0,267.82,128.18,East,West Bengal,UPI
+ORD-100869,2024-09-22,C1297,Rohan S. Gupta,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,1,48.0,48.0,38.44,9.56,West,Gujarat,UPI
+ORD-100870,2024-09-22,C1098,Rohan D. Das,Male,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,3,176.0,528.0,361.59,166.41,North,Punjab,Cash
+ORD-100871,2024-09-22,C1234,Manish T. Das,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,4,95.0,380.0,304.25,75.75,Central,Madhya Pradesh,UPI
+ORD-100872,2024-09-23,C1040,Priya N. Das,Female,P119,Cola (2 L),Beverages,Soft Drinks,3,100.0,300.0,207.35,92.65,West,Rajasthan,Debit Card
+ORD-100873,2024-09-23,C1294,Kavya X. Chauhan,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,3,141.0,423.0,400.27,22.73,South,Tamil Nadu,Debit Card
+ORD-100874,2024-09-24,C1133,Isha O. Mishra,Female,P114,Whole Wheat Atta (10 kg),Staples & Grains,Rice & Flour,1,514.0,514.0,483.36,30.64,West,Rajasthan,Debit Card
+ORD-100875,2024-09-24,C1227,Vivaan W. Pillai,Male,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,2,196.0,392.0,290.2,101.8,North,Delhi,Cash
+ORD-100876,2024-09-25,C1020,Harsh D. Yadav,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,5,141.0,705.0,672.12,32.88,South,Telangana,Unknown
+ORD-100877,2024-09-25,C1239,Nandini C. Kulkarni,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,6,58.0,348.0,234.75,113.25,West,Rajasthan,Debit Card
+ORD-100878,2024-09-25,C1221,Pooja G. Reddy,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,3,285.0,855.0,769.14,85.86,North,Haryana,Credit Card
+ORD-100879,2024-09-26,C1045,Isha W. Yadav,Female,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,1,164.0,164.0,120.37,43.63,South,Kerala,UPI
+ORD-100880,2024-09-27,C1241,Zoya Q. Khan,Female,P122,Packaged Water (12 x 1 L),Beverages,Water,1,175.0,175.0,137.34,37.66,Central,Madhya Pradesh,Debit Card
+ORD-100881,2024-09-28,C1104,Aditi T. Mishra,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,3,132.0,396.0,278.58,117.42,South,Karnataka,UPI
+ORD-100882,2024-09-28,C1081,Ananya O. Banerjee,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,7,69.0,483.0,433.16,49.84,East,Bihar,UPI
+ORD-100883,2024-09-29,C1285,Manish M. Verma,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,2,332.0,664.0,413.58,250.42,North,Uttar Pradesh,UPI
+ORD-100884,2024-09-29,C1175,Diya W. Pillai,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,3,58.0,174.0,112.83,61.17,East,Odisha,Net Banking
+ORD-100885,2024-09-30,C1279,Aarav W. Das,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,3,111.0,333.0,256.66,76.34,South,Kerala,Net Banking
+ORD-100886,2024-09-30,C1111,Harsh Q. Singh,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,41.0,205.0,190.62,14.38,West,Maharashtra,UPI
+ORD-100887,2024-10-02,C1083,Manish C. Mehta,Male,P115,Toor Dal (1 kg),Staples & Grains,Pulses,3,171.0,513.0,463.38,49.62,South,Karnataka,Cash
+ORD-100888,2024-10-03,C1116,Neha Z. Verma,Female,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,3,194.0,582.0,429.84,152.16,North,Haryana,Cash
+ORD-100889,2024-10-04,C1177,Siddharth K. Mishra,Male,P143,Shampoo (340 ml),Personal Care,Hair Care,3,327.0,981.0,656.97,324.03,East,Odisha,Net Banking
+ORD-100890,2024-10-04,C1269,Aditya E. Reddy,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,6,42.0,252.0,237.73,14.27,North,Punjab,UPI
+ORD-100891,2024-10-05,C1196,Nikhil N. Reddy,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,2,91.0,182.0,147.9,34.1,Central,Chhattisgarh,UPI
+ORD-100892,2024-10-05,C1263,Aarav O. Nair,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,3,140.0,420.0,388.88,31.12,Central,Madhya Pradesh,Credit Card
+ORD-100893,2024-10-06,C1162,Siddharth J. Iyer,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,4,173.0,692.0,501.47,190.53,East,Odisha,Credit Card
+ORD-100894,2024-10-06,C1081,Ananya O. Banerjee,Female,P145,Toothpaste (200 g),Personal Care,Oral Care,4,121.0,484.0,356.28,127.72,East,Bihar,Debit Card
+ORD-100895,2024-10-08,C1171,Nikhil U. Khan,Male,P120,Energy Drink (250 ml),Beverages,Soft Drinks,3,129.0,387.0,244.14,142.86,North,Haryana,Debit Card
+ORD-100896,2024-10-08,C1165,Aarav E. Verma,Male,P145,Toothpaste (200 g),Personal Care,Oral Care,4,119.0,476.0,314.62,161.38,Central,Chhattisgarh,Debit Card
+ORD-100897,2024-10-09,C1082,Tanvi V. Patel,Female,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,3,160.0,480.0,337.69,142.31,South,Telangana,UPI
+ORD-100898,2024-10-10,C1027,Ananya A. Pillai,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,4,57.0,228.0,152.99,75.01,East,Odisha,UPI
+ORD-100899,2024-10-11,C1257,Tanvi Y. Yadav,Female,P145,Toothpaste (200 g),Personal Care,Oral Care,4,122.0,488.0,345.41,142.59,West,Gujarat,Debit Card
+ORD-100900,2024-10-12,C1221,Pooja G. Reddy,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,3,88.0,264.0,239.14,24.86,North,Haryana,Debit Card
+ORD-100901,2024-10-12,C1253,Harsh W. Das,Male,P119,Cola (2 L),Beverages,Soft Drinks,3,100.0,300.0,206.73,93.27,West,Rajasthan,Debit Card
+ORD-100902,2024-10-13,C1022,Sneha R. Kulkarni,Female,P148,Hand Wash (500 ml),Personal Care,Hand & Body,2,122.0,244.0,178.36,65.64,South,Karnataka,Debit Card
+ORD-100903,2024-10-14,C1022,Sneha R. Kulkarni,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,57.0,57.0,47.33,9.67,South,Karnataka,UPI
+ORD-100904,2024-10-16,C1129,Gaurav M. Singh,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,7,58.0,406.0,275.99,130.01,South,Kerala,Cash
+ORD-100905,2024-10-17,C1050,Diya F. Kulkarni,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,1,143.0,143.0,112.94,30.06,West,Maharashtra,Cash
+ORD-100906,2024-10-18,C1244,Ankit L. Joshi,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,5,86.0,430.0,401.34,28.66,South,Telangana,UPI
+ORD-100907,2024-10-19,C1081,Ananya O. Banerjee,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,134.0,268.0,196.84,71.16,East,Bihar,UPI
+ORD-100908,2024-10-19,C1285,Manish M. Verma,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,5,93.0,465.0,346.3,118.7,North,Uttar Pradesh,Debit Card
+ORD-100909,2024-10-19,C1042,Rahul B. Singh,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,4,95.0,380.0,307.49,72.51,West,Maharashtra,Credit Card
+ORD-100910,2024-10-19,C1069,Karan I. Das,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,2,23.0,46.0,32.97,13.03,West,Maharashtra,Cash
+ORD-100911,2024-10-19,C1221,Pooja G. Reddy,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,6,58.0,348.0,284.29,63.71,North,Haryana,Credit Card
+ORD-100912,2024-10-20,C1114,Aditya L. Singh,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,4,186.0,744.0,490.48,253.52,West,Rajasthan,Net Banking
+ORD-100913,2024-10-20,C1131,Fatima A. Reddy,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,3,50.0,150.0,143.03,6.97,West,Rajasthan,UPI
+ORD-100914,2024-10-21,C1131,Fatima A. Reddy,Female,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,5,58.0,290.0,226.62,63.38,West,Rajasthan,Net Banking
+ORD-100915,2024-10-21,C1214,Varun J. Khan,Male,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,3,189.0,567.0,329.84,237.16,West,Gujarat,UPI
+ORD-100916,2024-10-21,C1241,Zoya Q. Khan,Female,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,5,47.0,235.0,204.86,30.14,Central,Madhya Pradesh,Debit Card
+ORD-100917,2024-10-22,C1170,Ankit N. Pillai,Male,P131,Sandwich Bread (400 g),Bakery & Breakfast,Bread & Bakery,3,46.0,138.0,116.23,21.77,North,Haryana,UPI
+ORD-100918,2024-10-22,C1234,Manish T. Das,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,321.0,963.0,664.35,298.65,Central,Madhya Pradesh,UPI
+ORD-100919,2024-10-23,C1245,Fatima S. Reddy,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,1,52.0,52.0,33.49,18.51,West,Gujarat,UPI
+ORD-100920,2024-10-24,C1168,Vivaan Z. Joshi,Male,P115,Toor Dal (1 kg),Staples & Grains,Pulses,4,171.0,684.0,629.91,54.09,South,Telangana,UPI
+ORD-100921,2024-10-25,C1148,Ananya P. Joshi,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,1,264.0,264.0,214.35,49.65,East,Bihar,Net Banking
+ORD-100922,2024-10-28,C1092,Ananya N. Reddy,Female,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,4,72.0,288.0,227.61,60.39,West,Rajasthan,Net Banking
+ORD-100923,2024-10-29,C1124,Vivaan D. Pillai,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,6,42.0,252.0,235.42,16.58,West,Rajasthan,UPI
+ORD-100924,2024-10-29,C1201,Rohan W. Yadav,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,2,315.0,630.0,379.14,250.86,North,Delhi,Debit Card
+ORD-100925,2024-10-31,C1102,Ananya F. Pillai,Female,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,3,71.0,213.0,166.21,46.79,South,Telangana,Credit Card
+ORD-100926,2024-10-31,C1010,Meera L. Iyer,Female,P121,Orange Juice (1 L),Beverages,Juices,2,122.0,244.0,167.83,76.17,West,Rajasthan,Cash
+ORD-100927,2024-11-01,C1297,Rohan S. Gupta,Male,P119,Cola (2 L),Beverages,Soft Drinks,2,99.0,198.0,144.82,53.18,West,Gujarat,UPI
+ORD-100928,2024-11-01,C1130,Aditya T. Pillai,Male,P103,Orange Nagpur (1 kg),Fruits & Vegetables,Fresh Fruits,2,95.0,190.0,157.27,32.73,South,Kerala,Credit Card
+ORD-100929,2024-11-02,C1259,Riya M. Reddy,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,7,72.0,504.0,441.89,62.11,East,West Bengal,Debit Card
+ORD-100930,2024-11-03,C1221,Pooja G. Reddy,Female,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,4,145.0,580.0,444.52,135.48,North,Haryana,UPI
+ORD-100931,2024-11-03,C1051,Rahul M. Nair,Male,P147,Face Wash (100 ml),Personal Care,Skin Care,1,202.0,202.0,122.66,79.34,North,Delhi,UPI
+ORD-100932,2024-11-03,C1027,Ananya A. Pillai,Female,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,4,39.0,156.0,147.58,8.42,East,Odisha,Net Banking
+ORD-100933,2024-11-04,C1106,Manish H. Sharma,Male,P119,Cola (2 L),Beverages,Soft Drinks,1,99.0,99.0,72.85,26.15,South,Karnataka,UPI
+ORD-100934,2024-11-04,C1247,Nikhil G. Reddy,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,4,48.0,192.0,167.45,24.55,West,Rajasthan,Cash
+ORD-100935,2024-11-04,C1177,Siddharth K. Mishra,Male,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,1,174.0,174.0,131.03,42.97,East,Odisha,UPI
+ORD-100936,2024-11-05,C1041,Shruti U. Reddy,Female,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,1,140.0,140.0,132.45,7.55,West,Rajasthan,UPI
+ORD-100937,2024-11-05,C1102,Ananya F. Pillai,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,9,70.0,630.0,571.57,58.43,South,Telangana,Debit Card
+ORD-100938,2024-11-06,C1191,Manish E. Mehta,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,1,48.0,48.0,39.27,8.73,East,West Bengal,Net Banking
+ORD-100939,2024-11-06,C1033,Siddharth Q. Iyer,Male,P119,Cola (2 L),Beverages,Soft Drinks,2,101.0,202.0,133.42,68.58,East,Odisha,UPI
+ORD-100940,2024-11-06,C1102,Ananya F. Pillai,Female,P121,Orange Juice (1 L),Beverages,Juices,2,126.0,252.0,171.54,80.46,South,Telangana,UPI
+ORD-100941,2024-11-08,C1188,Riya J. Khan,Female,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,3,42.0,126.0,121.9,4.1,West,Rajasthan,Net Banking
+ORD-100942,2024-11-08,C1212,Pooja V. Mishra,Female,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,4,63.0,252.0,188.35,63.65,East,Odisha,Debit Card
+ORD-100943,2024-11-08,C1263,Aarav O. Nair,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,628.0,628.0,584.41,43.59,Central,Madhya Pradesh,UPI
+ORD-100944,2024-11-10,C1196,Nikhil N. Reddy,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,3,47.0,141.0,115.66,25.34,Central,Chhattisgarh,UPI
+ORD-100945,2024-11-11,C1156,Priya T. Verma,Female,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,3,252.0,756.0,529.3,226.7,East,Bihar,Debit Card
+ORD-100946,2024-11-11,C1043,Siddharth I. Khan,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,5,116.0,580.0,366.62,213.38,Central,Chhattisgarh,Credit Card
+ORD-100947,2024-11-11,C1090,Karan Z. Yadav,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,5,39.0,195.0,185.38,9.62,South,Karnataka,Cash
+ORD-100948,2024-11-12,C1162,Siddharth J. Iyer,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,4,147.0,588.0,473.14,114.86,East,Odisha,Cash
+ORD-100949,2024-11-13,C1009,Neha E. Mishra,Female,P140,Floor Cleaner (1 L),Household Care,Home Cleaning,2,200.0,400.0,280.98,119.02,South,Karnataka,Debit Card
+ORD-100950,2024-11-14,C1027,Ananya A. Pillai,Female,P114,Whole Wheat Atta (10 kg),Staples & Grains,Rice & Flour,1,499.0,499.0,470.34,28.66,East,Odisha,UPI
+ORD-100951,2024-11-16,C1022,Sneha R. Kulkarni,Female,P121,Orange Juice (1 L),Beverages,Juices,2,128.0,256.0,185.61,70.39,South,Karnataka,UPI
+ORD-100952,2024-11-16,C1064,Meera Z. Chauhan,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,3,255.0,765.0,513.6,251.4,Central,Madhya Pradesh,UPI
+ORD-100953,2024-11-16,C1221,Pooja G. Reddy,Female,P138,Dishwash Liquid (750 ml),Household Care,Kitchen Cleaning,1,160.0,160.0,117.69,42.31,North,Haryana,Debit Card
+ORD-100954,2024-11-16,C1068,Gaurav B. Verma,Male,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,4,74.0,296.0,213.79,82.21,North,Punjab,UPI
+ORD-100955,2024-11-16,C1238,Manish V. Verma,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,1,172.0,172.0,136.88,35.12,North,Uttar Pradesh,Net Banking
+ORD-100956,2024-11-16,C1285,Manish M. Verma,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,292.0,292.0,250.47,41.53,North,Uttar Pradesh,Debit Card
+ORD-100957,2024-11-17,C1312,Meera T. Patel,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,2,270.0,540.0,420.8,119.2,South,Kerala,UPI
+ORD-100958,2024-11-17,C1222,Gaurav N. Banerjee,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,6,57.0,342.0,277.24,64.76,North,Uttar Pradesh,UPI
+ORD-100959,2024-11-20,C1251,Nikhil I. Khan,Male,P104,Tomato (1 kg),Fruits & Vegetables,Fresh Vegetables,5,42.0,210.0,198.43,11.57,East,West Bengal,UPI
+ORD-100960,2024-11-20,C1041,Shruti U. Reddy,Female,P120,Energy Drink (250 ml),Beverages,Soft Drinks,4,127.0,508.0,316.03,191.97,West,Rajasthan,Credit Card
+ORD-100961,2024-11-20,C1221,Pooja G. Reddy,Female,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,8,57.0,456.0,304.68,151.32,North,Haryana,Debit Card
+ORD-100962,2024-11-20,C1270,Nikhil L. Iyer,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,282.0,282.0,238.79,43.21,North,Delhi,Debit Card
+ORD-100963,2024-11-21,C1083,Manish C. Mehta,Male,P119,Cola (2 L),Beverages,Soft Drinks,3,97.0,291.0,209.5,81.5,South,Karnataka,UPI
+ORD-100964,2024-11-21,C1029,Zoya O. Chauhan,Female,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,1,23.0,23.0,17.4,5.6,West,Gujarat,UPI
+ORD-100965,2024-11-22,C1131,Fatima A. Reddy,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,293.0,293.0,258.02,34.98,West,Rajasthan,UPI
+ORD-100966,2024-11-22,C1162,Siddharth J. Iyer,Male,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,6,40.0,240.0,226.34,13.66,East,Odisha,Cash
+ORD-100967,2024-11-22,C1028,Rohan H. Patel,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,4,53.0,212.0,132.45,79.55,West,Gujarat,Credit Card
+ORD-100968,2024-11-23,C1191,Manish E. Mehta,Male,P133,Corn Flakes (475 g),Bakery & Breakfast,Cereals,4,214.0,856.0,596.36,259.64,East,West Bengal,Debit Card
+ORD-100969,2024-11-24,C1279,Aarav W. Das,Male,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,1,63.0,63.0,50.03,12.97,South,Kerala,Credit Card
+ORD-100970,2024-11-24,C1238,Manish V. Verma,Male,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,1,202.0,202.0,147.94,54.06,North,Uttar Pradesh,UPI
+ORD-100971,2024-11-24,C1311,Rahul M. Das,Male,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,2,117.0,234.0,163.21,70.79,South,Tamil Nadu,Net Banking
+ORD-100972,2024-11-24,C1246,Arjun Z. Khan,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,4,53.0,212.0,139.5,72.5,West,Rajasthan,Cash
+ORD-100973,2024-11-25,C1136,Harsh J. Sharma,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,1,98.0,98.0,76.14,21.86,South,Kerala,UPI
+ORD-100974,2024-11-25,C1144,Ananya N. Chauhan,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,3,138.0,414.0,313.31,100.69,West,Rajasthan,Net Banking
+ORD-100975,2024-11-26,C1167,Imran S. Nair,Male,P147,Face Wash (100 ml),Personal Care,Skin Care,2,196.0,392.0,249.73,142.27,West,Rajasthan,Credit Card
+ORD-100976,2024-11-27,C1086,Sneha X. Khan,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,4,85.0,340.0,312.41,27.59,South,Kerala,UPI
+ORD-100977,2024-11-27,C1288,Rahul H. Chauhan,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,2,292.0,584.0,504.86,79.14,West,Maharashtra,Net Banking
+ORD-100978,2024-11-27,C1249,Tanvi U. Das,Female,P105,Onion (1 kg),Fruits & Vegetables,Fresh Vegetables,5,41.0,205.0,198.96,6.04,South,Telangana,Cash
+ORD-100979,2024-11-27,C1238,Manish V. Verma,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,3,142.0,426.0,317.26,108.74,North,Uttar Pradesh,UPI
+ORD-100980,2024-11-28,C1041,Shruti U. Reddy,Female,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,3,195.0,585.0,415.23,169.77,West,Rajasthan,Cash
+ORD-100981,2024-11-28,C1083,Manish C. Mehta,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,632.0,632.0,579.81,52.19,South,Karnataka,UPI
+ORD-100982,2024-11-28,C1279,Aarav W. Das,Male,P109,Paneer (200 g),Dairy & Eggs,Cheese & Paneer,1,96.0,96.0,73.5,22.5,South,Kerala,UPI
+ORD-100983,2024-11-29,C1115,Neha S. Patel,Female,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,7,52.0,364.0,244.12,119.88,East,West Bengal,Debit Card
+ORD-100984,2024-11-29,C1252,Shruti P. Kulkarni,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,629.0,629.0,560.46,68.54,West,Maharashtra,UPI
+ORD-100985,2024-11-29,C1080,Pooja H. Yadav,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,3,316.0,948.0,624.72,323.28,West,Gujarat,UPI
+ORD-100986,2024-11-29,C1063,Isha S. Kulkarni,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,1,51.0,51.0,49.19,1.81,South,Kerala,UPI
+ORD-100987,2024-11-30,C1314,Harsh H. Banerjee,Male,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,1,327.0,327.0,216.83,110.17,South,Telangana,UPI
+ORD-100988,2024-11-30,C1163,Manish Q. Reddy,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,5,46.0,230.0,197.53,32.47,West,Rajasthan,UPI
+ORD-100989,2024-11-30,C1148,Ananya P. Joshi,Female,P119,Cola (2 L),Beverages,Soft Drinks,5,100.0,500.0,352.29,147.71,East,Bihar,Cash
+ORD-100990,2024-11-30,C1244,Ankit L. Joshi,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,2,89.0,178.0,165.27,12.73,South,Telangana,Net Banking
+ORD-100991,2024-11-30,C1133,Isha O. Mishra,Female,P134,Rolled Oats (1 kg),Bakery & Breakfast,Cereals,1,201.0,201.0,152.54,48.46,West,Rajasthan,UPI
+ORD-100992,2024-12-02,C1085,Siddharth Q. Iyer,Male,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,3,71.0,213.0,186.14,26.86,West,Gujarat,Credit Card
+ORD-100993,2024-12-03,C1279,Aarav W. Das,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,1,58.0,58.0,47.24,10.76,South,Kerala,Unknown
+ORD-100994,2024-12-03,C1037,Arjun S. Chauhan,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,3,642.0,1926.0,1731.8,194.2,South,Telangana,Credit Card
+ORD-100995,2024-12-04,C1106,Manish H. Sharma,Male,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,134.0,268.0,187.07,80.93,South,Karnataka,Credit Card
+ORD-100996,2024-12-04,C1073,Arjun K. Das,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,5,85.0,425.0,398.86,26.14,South,Kerala,Cash
+ORD-100997,2024-12-04,C1273,Isha G. Chauhan,Female,P114,Whole Wheat Atta (10 kg),Staples & Grains,Rice & Flour,1,490.0,490.0,459.57,30.43,South,Telangana,Debit Card
+ORD-100998,2024-12-05,C1312,Meera T. Patel,Female,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,1,292.0,292.0,258.36,33.64,South,Kerala,Net Banking
+ORD-100999,2024-12-06,C1163,Manish Q. Reddy,Male,P111,Salted Butter (500 g),Dairy & Eggs,Butter & Ghee,3,286.0,858.0,745.11,112.89,West,Rajasthan,Unknown
+ORD-101000,2024-12-06,C1111,Harsh Q. Singh,Male,P133,Corn Flakes (475 g),Bakery & Breakfast,Cereals,2,210.0,420.0,286.1,133.9,West,Maharashtra,Debit Card
+ORD-101001,2024-12-07,C1295,Priya E. Das,Female,P116,Sugar (1 kg),Staples & Grains,Sugar & Salt,3,50.0,150.0,145.8,4.2,North,Haryana,UPI
+ORD-101002,2024-12-08,C1042,Rahul B. Singh,Male,P127,Cream Biscuits (300 g),Snacks & Confectionery,Biscuits,5,58.0,290.0,190.02,99.98,West,Maharashtra,UPI
+ORD-101003,2024-12-08,C1068,Gaurav B. Verma,Male,P146,Body Wash (250 ml),Personal Care,Skin Care,2,252.0,504.0,326.24,177.76,North,Punjab,Cash
+ORD-101004,2024-12-09,C1252,Shruti P. Kulkarni,Female,P137,Detergent Powder (2 kg),Household Care,Laundry,4,269.0,1076.0,797.14,278.86,West,Maharashtra,UPI
+ORD-101005,2024-12-09,C1022,Sneha R. Kulkarni,Female,P124,Instant Coffee (100 g),Beverages,Tea & Coffee,2,321.0,642.0,389.29,252.71,South,Karnataka,Net Banking
+ORD-101006,2024-12-10,C1257,Tanvi Y. Yadav,Female,P143,Shampoo (340 ml),Personal Care,Hair Care,2,329.0,658.0,398.62,259.38,West,Gujarat,UPI
+ORD-101007,2024-12-11,C1253,Harsh W. Das,Male,P121,Orange Juice (1 L),Beverages,Juices,5,127.0,635.0,446.57,188.43,West,Rajasthan,Cash
+ORD-101008,2024-12-11,C1253,Harsh W. Das,Male,P132,Multigrain Bread (400 g),Bakery & Breakfast,Bread & Bakery,3,63.0,189.0,144.66,44.34,West,Rajasthan,UPI
+ORD-101009,2024-12-12,C1051,Rahul M. Nair,Male,P118,Sunflower Oil (1 L),Staples & Grains,Cooking Oil,1,144.0,144.0,137.96,6.04,North,Delhi,UPI
+ORD-101010,2024-12-12,C1102,Ananya F. Pillai,Female,P119,Cola (2 L),Beverages,Soft Drinks,1,98.0,98.0,65.94,32.06,South,Telangana,UPI
+ORD-101011,2024-12-12,C1083,Manish C. Mehta,Male,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,135.0,270.0,187.57,82.43,South,Karnataka,Cash
+ORD-101012,2024-12-12,C1188,Riya J. Khan,Female,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,5,72.0,360.0,274.12,85.88,West,Rajasthan,Credit Card
+ORD-101013,2024-12-13,C1304,Gaurav P. Patel,Male,P106,Spinach (250 g),Fruits & Vegetables,Leafy Greens,1,23.0,23.0,17.39,5.61,South,Telangana,UPI
+ORD-101014,2024-12-14,C1090,Karan Z. Yadav,Male,P135,Peanut Butter (340 g),Bakery & Breakfast,Spreads,2,247.0,494.0,343.73,150.27,South,Karnataka,Cash
+ORD-101015,2024-12-14,C1033,Siddharth Q. Iyer,Male,P101,Banana (1 kg),Fruits & Vegetables,Fresh Fruits,2,58.0,116.0,94.31,21.69,East,Odisha,UPI
+ORD-101016,2024-12-15,C1059,Rohan Q. Pillai,Male,P110,Cheese Slices (200 g),Dairy & Eggs,Cheese & Paneer,3,147.0,441.0,347.41,93.59,West,Gujarat,Debit Card
+ORD-101017,2024-12-15,C1138,Aditi X. Verma,Female,P139,Kitchen Tissue Roll,Household Care,Kitchen Cleaning,2,131.0,262.0,187.89,74.11,Central,Chhattisgarh,UPI
+ORD-101018,2024-12-15,C1193,Tanvi S. Patel,Female,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,6,72.0,432.0,388.32,43.68,North,Punjab,UPI
+ORD-101019,2024-12-18,C1080,Pooja H. Yadav,Female,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,4,89.0,356.0,323.61,32.39,West,Gujarat,Credit Card
+ORD-101020,2024-12-19,C1021,Tanvi K. Yadav,Female,P129,Instant Noodles (5 pack),Snacks & Confectionery,Instant Food,7,75.0,525.0,381.28,143.72,West,Maharashtra,UPI
+ORD-101021,2024-12-20,C1039,Tanvi G. Mishra,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,3,641.0,1923.0,1732.32,190.68,East,West Bengal,Cash
+ORD-101022,2024-12-21,C1112,Imran X. Sharma,Male,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,1,650.0,650.0,598.34,51.66,South,Telangana,Debit Card
+ORD-101023,2024-12-21,C1159,Imran O. Sharma,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,5,45.0,225.0,188.51,36.49,Central,Madhya Pradesh,Cash
+ORD-101024,2024-12-22,C1041,Shruti U. Reddy,Female,P113,Basmati Rice (5 kg),Staples & Grains,Rice & Flour,2,653.0,1306.0,1176.02,129.98,West,Rajasthan,Debit Card
+ORD-101025,2024-12-22,C1279,Aarav W. Das,Male,P122,Packaged Water (12 x 1 L),Beverages,Water,1,173.0,173.0,125.07,47.93,South,Kerala,Credit Card
+ORD-101026,2024-12-24,C1159,Imran O. Sharma,Male,P137,Detergent Powder (2 kg),Household Care,Laundry,4,276.0,1104.0,904.47,199.53,Central,Madhya Pradesh,Debit Card
+ORD-101027,2024-12-24,C1011,Kavya S. Patel,Female,P128,Dark Chocolate (100 g),Snacks & Confectionery,Chocolates,2,185.0,370.0,240.64,129.36,North,Uttar Pradesh,Credit Card
+ORD-101028,2024-12-25,C1118,Nikhil N. Joshi,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,1,54.0,54.0,37.52,16.48,Central,Chhattisgarh,Cash
+ORD-101029,2024-12-25,C1102,Ananya F. Pillai,Female,P146,Body Wash (250 ml),Personal Care,Skin Care,2,258.0,516.0,341.48,174.52,South,Telangana,UPI
+ORD-101030,2024-12-25,C1117,Vivaan G. Das,Male,P141,Toilet Cleaner (500 ml),Household Care,Home Cleaning,3,108.0,324.0,248.58,75.42,North,Haryana,Cash
+ORD-101031,2024-12-26,C1232,Gaurav F. Chauhan,Male,P107,Full Cream Milk (1 L),Dairy & Eggs,Milk & Curd,3,69.0,207.0,184.15,22.85,West,Rajasthan,Debit Card
+ORD-101032,2024-12-27,C1074,Pooja R. Mishra,Female,P102,Apple Shimla (1 kg),Fruits & Vegetables,Fresh Fruits,4,180.0,720.0,589.74,130.26,South,Kerala,Debit Card
+ORD-101033,2024-12-27,C1280,Harsh D. Yadav,Male,P125,Potato Chips (150 g),Snacks & Confectionery,Chips & Namkeen,5,51.0,255.0,170.47,84.53,West,Gujarat,Net Banking
+ORD-101034,2024-12-27,C1234,Manish T. Das,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,6,47.0,282.0,244.05,37.95,Central,Madhya Pradesh,Net Banking
+ORD-101035,2024-12-29,C1003,Siddharth O. Chauhan,Male,P108,Curd (400 g),Dairy & Eggs,Milk & Curd,1,48.0,48.0,38.69,9.31,South,Telangana,UPI
+ORD-101036,2024-12-29,C1059,Rohan Q. Pillai,Male,P112,Eggs (12 pcs),Dairy & Eggs,Eggs,3,87.0,261.0,242.66,18.34,West,Gujarat,UPI
+ORD-101037,2024-12-29,C1023,Kavya Y. Sharma,Female,P126,Namkeen Mixture (400 g),Snacks & Confectionery,Chips & Namkeen,3,117.0,351.0,215.35,135.65,South,Telangana,UPI
+ORD-101038,2024-12-30,C1028,Rohan H. Patel,Male,P133,Corn Flakes (475 g),Bakery & Breakfast,Cereals,4,208.0,832.0,572.73,259.27,West,Gujarat,UPI
+ORD-101039,2024-12-31,C1020,Harsh D. Yadav,Male,P136,Strawberry Jam (500 g),Bakery & Breakfast,Spreads,3,171.0,513.0,339.15,173.85,South,Telangana,Credit Card
+ORD-101040,2024-12-31,C1280,Harsh D. Yadav,Male,P130,Roasted Almonds (200 g),Snacks & Confectionery,Dry Fruits,3,229.0,687.0,453.55,233.45,West,Gujarat,Net Banking

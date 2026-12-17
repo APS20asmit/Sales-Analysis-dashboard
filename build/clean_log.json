@@ -1,0 +1,28 @@
+{
+ "raw_rows": 1068,
+ "duplicates_removed": 28,
+ "region_variants_fixed": 40,
+ "payment_variants_fixed": 45,
+ "gender_variants_fixed": 30,
+ "category_variants_fixed": 22,
+ "non_iso_dates_fixed": 13,
+ "unparsed_dates": 0,
+ "invalid_quantity_removed": 4,
+ "blank_before": {
+  "Customer Name": 12,
+  "Gender": 15,
+  "Unit Price": 6,
+  "Sales": 8,
+  "Cost": 4,
+  "Profit": 7,
+  "State": 10,
+  "Payment Mode": 14
+ },
+ "sales_recalculated_wrong": 12,
+ "sales_recalculated_blank": 8,
+ "profit_recalculated_wrong": 18,
+ "cost_estimated_blank": 4,
+ "profit_recalculated_blank": 7,
+ "clean_rows": 1036,
+ "blank_after": 0
+}

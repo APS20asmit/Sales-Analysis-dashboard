@@ -1,0 +1,23 @@
+{
+ "blank_customer_name": 12,
+ "blank_gender": 15,
+ "blank_state": 10,
+ "blank_payment_mode": 14,
+ "blank_unit_price": 6,
+ "blank_sales": 8,
+ "blank_cost": 4,
+ "blank_profit": 7,
+ "inconsistent_text_rows": 137,
+ "text_quantity": 20,
+ "text_date": 25,
+ "wrong_sales": 12,
+ "wrong_profit": 18,
+ "invalid_quantity": 4,
+ "exact_duplicates": 28,
+ "invalid_order_ids": [
+  "ORD-100507",
+  "ORD-100438",
+  "ORD-100632",
+  "ORD-100209"
+ ]
+}
